@@ -1,66 +1,73 @@
 {
-  "generatedAt": "2026-11-30T04:02:05.439Z",
+  "generatedAt": "2026-11-30T05:41:20.032Z",
   "items": [
     {
       "id": "89b60282af5c1ecc0453511e",
-      "title": "客户资料",
+      "title": "Gemini反重力先调好这6处",
       "referencePreview": "assets/89b60282af5c1ecc0453511e/reference/preview.mp4",
-      "overlayTitle": "",
+      "overlayTitle": "Gemini反重力先调好这6处",
       "scriptText": "谷歌这俩新模型，现在真能跟Opus五点五掰手腕了。可当你装上反重力，第一反应大概率是：这什么东西？先别急着骂，跟我把这六个地方调好，上手会顺很多。第一步，汉化加额度监控。如果你现在看到的还是英文界面，可以把配套提示词发给它，让它先检查软件版本，再安装适配的社区汉化和额度监控工具。装好以后，界面更容易看懂，剩余额度、重置时间这些信息，也方便随时查看。第二步，改界面布局。如果你打开以后找不到终端和代码审查，去设置里的通用选项，找到界面布局，切换成软件工程。终端、文件和修改记录这些开发工具，就能更方便地看到了。下面四步，还有全局规则和搬家指令，记得先收藏。第三步，调自动执行权限。想减少干两步就弹窗，可以先看看权限设置里的 Auto 模式。普通的文件修改和安全命令可以自动处理，需要你判断的高风险操作，再停下来确认。Turbo 极速模式放开的权限更大，适合在隔离的测试环境里用，别指望后面加几句规则，就能兜住所有操作。第四步，大小模型混搭。这是反重力很值得试的一个功能。在支持的账号和套餐里，打开模型设置，找到 Orchestrator 编排设置，就能分别选择负责规划和执行的模型。复杂需求怎么拆、方案怎么定、结果怎么检查，交给能力更强的模型。查文件、改代码、跑测试，交给速度更快的执行模型。具体能选哪些，就看你账号里的模型列表，里面有 Claude 的话，也可以一起搭配。第五步，设置全局规则。想让它按你的习惯干活，就把要求提前写清楚。比如全程用中文交流和汇报，复杂修改先给方案，遵守项目现有规范，做完运行必要的检查，删除数据、覆盖重要文件这些操作先确认。写好以后，再结合软件里的权限设置一起用。第六步，一键搬家。以前在 Claude Code 或 Codex 里配好的 MCP、技能和规则，也可以让反重力帮你导入。新开一个对话，告诉它，检查我电脑上原来的配置，把适配的内容迁移过来，整理成一个我自己的插件。迁移完成，再让它检查哪些已经能用，哪些还需要登录、授权或者调整。这样，你以前积累的工作习惯，就能接着用起来。这六步调完，再拿一个真实项目跑一遍，从改功能到测试验收，看看它适不适合当你的主力工具。视频里提到的提示词、规则模板和搬家指令，需要的评论区留个「反重力」，我发你。",
-      "publishCopy": "",
+      "publishCopy": "谷歌Antigravity反重力，装完先别急着用，先做这6步操作！#Gemini #谷歌反重力 #AI学习 #AI工具 #ai工具测评",
       "claimText": "",
       "claimUrl": "",
       "pip": [
         {
-          "name": "客户资料-画中画-01.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-01.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-02.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-02.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-02.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-03.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-03.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-03.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-04.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-04.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-04.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-04.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-05.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-05.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-05.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-05.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-06.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-06.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-06.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-06.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-07.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-07.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-07.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-07.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-07.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-07.mp4?download=1",
           "mediaType": "video"
         },
         {
-          "name": "客户资料-画中画-08.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/客户资料-画中画-08.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-08.mp4?download=1",
+          "name": "Gemini反重力先调好这6处-画中画-08.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-08.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-08.mp4?download=1",
           "mediaType": "video"
         }
       ],
-      "claimFiles": []
+      "claimFiles": [
+        {
+          "name": "Gemini反重力先调好这6处-领取资料-01.pdf",
+          "url": "assets/89b60282af5c1ecc0453511e/claim/Gemini反重力先调好这6处-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/claim/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
     },
     {
       "id": "fbabe54e151c54220cbb6cd5",
