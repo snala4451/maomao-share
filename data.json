@@ -1,6 +1,61 @@
 {
-  "generatedAt": "2026-12-07T03:48:51.283Z",
+  "generatedAt": "2026-12-07T07:47:23.103Z",
   "items": [
+    {
+      "id": "8e6d8b774400a4c7f8f9c77a",
+      "title": "Codex接入抖音CLI",
+      "referencePreview": "assets/8e6d8b774400a4c7f8f9c77a/reference/preview.mp4",
+      "overlayTitle": "Codex接入抖音CLI",
+      "scriptText": "Codex现在可以通过抖音官方CLI，读取你自己的作品列表和文稿，辅助做内容复盘了。目前这个版本，主要保留了自己的作品查询、作品文稿获取和收藏作品查询这些功能。比如你已经发了十条视频，可以给它一个具体任务，把这些作品的标题和能获取到的文稿整理出来，看看每条讲了什么、开头怎么切入、内容结构有什么区别，再找找哪些观点反复讲过，哪些问题还值得继续展开。这样，下一轮选题就有了可以参考的内容积累。怎么开始？把最新的官方安装指南发给Codex，让它安装工具和配套Skill，再用抖音扫码确认授权。接好以后，先选十条自己的作品，要求它把原文依据和分析建议一起列出来。你再对照原片检查，看看文稿有没有遗漏，分析是不是符合自己的表达，建议有没有实际参考价值。查询收藏作品时，也可以根据接口返回的信息，整理自己平时关注的内容方向。整个过程，都以当前版本实际能返回的内容为准。想试试用Codex复盘自己的抖音作品，评论区留个「CLI」，我把当前版本的官方安装指南和可直接复制的复盘提示词发给你，先拿自己的十条作品跑一遍。",
+      "publishCopy": "抖音开放CLI，Codex参与作品复盘与内容协作的新方式 #Codex #抖音CLI #AI应用 #内容创作 #数据分析",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "Codex接入抖音CLI-画中画-01.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-02.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-03.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-04.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-04.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-05.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-05.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-06.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-06.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-07.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-07.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-07.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": []
+    },
     {
       "id": "89b60282af5c1ecc0453511e",
       "title": "Gemini反重力先调好这6处",
