@@ -4,7 +4,7 @@
     {
       "id": "8e6d8b774400a4c7f8f9c77a",
       "title": "Codex接入抖音CLI",
-      "referencePreview": "assets/8e6d8b774400a4c7f8f9c77a/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Codex接入抖音CLI",
       "scriptText": "Codex现在可以通过抖音官方CLI，读取你自己的作品列表和文稿，辅助做内容复盘了。目前这个版本，主要保留了自己的作品查询、作品文稿获取和收藏作品查询这些功能。比如你已经发了十条视频，可以给它一个具体任务，把这些作品的标题和能获取到的文稿整理出来，看看每条讲了什么、开头怎么切入、内容结构有什么区别，再找找哪些观点反复讲过，哪些问题还值得继续展开。这样，下一轮选题就有了可以参考的内容积累。怎么开始？把最新的官方安装指南发给Codex，让它安装工具和配套Skill，再用抖音扫码确认授权。接好以后，先选十条自己的作品，要求它把原文依据和分析建议一起列出来。你再对照原片检查，看看文稿有没有遗漏，分析是不是符合自己的表达，建议有没有实际参考价值。查询收藏作品时，也可以根据接口返回的信息，整理自己平时关注的内容方向。整个过程，都以当前版本实际能返回的内容为准。想试试用Codex复盘自己的抖音作品，评论区留个「CLI」，我把当前版本的官方安装指南和可直接复制的复盘提示词发给你，先拿自己的十条作品跑一遍。",
       "publishCopy": "抖音开放CLI，Codex参与作品复盘与内容协作的新方式 #Codex #抖音CLI #AI应用 #内容创作 #数据分析",
@@ -54,14 +54,7 @@
           "mediaType": "video"
         }
       ],
-      "claimFiles": [
-        {
-          "name": "Codex接入抖音CLI-领取资料-01.pdf",
-          "url": "assets/8e6d8b774400a4c7f8f9c77a/claim/Codex接入抖音CLI-领取资料-01.pdf",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/claim/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
-          "mediaType": "document"
-        }
-      ]
+      "claimFiles": []
     },
     {
       "id": "89b60282af5c1ecc0453511e",
@@ -569,14 +562,7 @@
       "publishCopy": "你的codex不加上这么一个全局规则，很有可能有一半以上的token被白白烧了#AI开发#OPC#Codex",
       "claimText": "之所以后面去修改代码的时候会小题大做、很复杂，其实本质还是 superpower 这个开发规范化的技能造成的。所以我们对这个技能做了一个很复杂的规范。\n\n你把这个发给 codex，它就可以帮你重新规范。后期开发的时候它就会做好区分，不会在修改小功能的时候也是全局去乱搞。\n\n你可以试一试，我试了还是很有效果的",
       "claimUrl": "",
-      "pip": [
-        {
-          "name": "避免codex过度消耗-画中画-01.mp4",
-          "url": "assets/482974908344fbdcfa89e7fc/pip/避免codex过度消耗-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/482974908344fbdcfa89e7fc/pip/%E9%81%BF%E5%85%8Dcodex%E8%BF%87%E5%BA%A6%E6%B6%88%E8%80%97-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        }
-      ],
+      "pip": [],
       "claimFiles": [
         {
           "name": "避免codex过度消耗-领取资料-01.docx",
@@ -653,14 +639,7 @@
       "publishCopy": "怎么样能让codex能力翻倍#Codex#GPT#ai#ai教程#skill",
       "claimText": "",
       "claimUrl": "",
-      "pip": [
-        {
-          "name": "怎么样能让codex能力翻倍-画中画-01.mp4",
-          "url": "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/pip/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        }
-      ],
+      "pip": [],
       "claimFiles": [
         {
           "name": "怎么样能让codex能力翻倍-领取资料-01.pdf",
@@ -961,12 +940,6 @@
       "claimUrl": "",
       "pip": [
         {
-          "name": "Codex越用越慢先清理这些指令-画中画-01.mp4",
-          "url": "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6769b535a092c18345befc68/pip/Codex%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%85%A2%E5%85%88%E6%B8%85%E7%90%86%E8%BF%99%E4%BA%9B%E6%8C%87%E4%BB%A4-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "Codex越用越慢先清理这些指令-画中画-02.png",
           "url": "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-02.png",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6769b535a092c18345befc68/pip/Codex%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%85%A2%E5%85%88%E6%B8%85%E7%90%86%E8%BF%99%E4%BA%9B%E6%8C%87%E4%BB%A4-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
@@ -1008,12 +981,6 @@
           "name": "Codex最值得装的10个Skill-画中画-03.mp4",
           "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-03.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
-          "name": "Codex最值得装的10个Skill-画中画-04.mp4",
-          "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
           "mediaType": "video"
         },
         {
@@ -1099,21 +1066,9 @@
       "claimUrl": "",
       "pip": [
         {
-          "name": "别再让员工各玩各的Codex-画中画-01.mp4",
-          "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "别再让员工各玩各的Codex-画中画-02.mp4",
           "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-02.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
-          "name": "别再让员工各玩各的Codex-画中画-03.mp4",
-          "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-03.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
           "mediaType": "video"
         }
       ],
@@ -1127,5 +1082,14 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/8e6d8b774400a4c7f8f9c77a/reference/preview.mp4（GitHub 未接受）",
+    "assets/8e6d8b774400a4c7f8f9c77a/claim/Codex接入抖音CLI-领取资料-01.pdf（GitHub 未接受）",
+    "assets/482974908344fbdcfa89e7fc/pip/避免codex过度消耗-画中画-01.mp4（GitHub 未接受）",
+    "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4（GitHub 未接受）",
+    "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-01.mp4（GitHub 未接受）",
+    "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4（GitHub 未接受）",
+    "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-01.mp4（GitHub 未接受）",
+    "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-03.mp4（GitHub 未接受）"
+  ]
 }
