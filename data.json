@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:47:23.103Z",
+  "generatedAt": "2026-12-10T09:04:00.559Z",
   "items": [
     {
       "id": "8e6d8b774400a4c7f8f9c77a",
@@ -54,7 +54,14 @@
           "mediaType": "video"
         }
       ],
-      "claimFiles": []
+      "claimFiles": [
+        {
+          "name": "Codex接入抖音CLI-领取资料-01.pdf",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/claim/Codex接入抖音CLI-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/claim/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
     },
     {
       "id": "89b60282af5c1ecc0453511e",
