@@ -1121,12 +1121,6 @@
           "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-02.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
           "mediaType": "video"
-        },
-        {
-          "name": "别再让员工各玩各的Codex-画中画-03.mp4",
-          "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-03.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
-          "mediaType": "video"
         }
       ],
       "claimFiles": [
@@ -1139,5 +1133,7 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-03.mp4（GitHub 未接受）"
+  ]
 }
