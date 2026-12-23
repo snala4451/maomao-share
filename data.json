@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T13:25:58.776Z",
+  "generatedAt": "2026-12-23T07:40:39.062Z",
   "items": [
     {
       "id": "a0e5a8ccfde09e79c2664773",
       "title": "OpenAI 工程师亲自教 用 GPT-6.3 做宣传片",
-      "referencePreview": "",
+      "referencePreview": "assets/a0e5a8ccfde09e79c2664773/reference/preview.mp4",
       "overlayTitle": "OpenAI 工程师亲自教 用 GPT-6.3 做宣传片",
       "scriptText": "同样是用GPT-6.3做宣传片，为什么OpenAI工程师做出近两千万播放的作品，有些人自己做却像抽盲盒？差别可能不在模型，而在你怎么指挥它。我把工程师公开的方法压成五步，再用校门口的糖葫芦举例。第一，先给真实卖点，别只说“做成发布会风格”。告诉它顾客在意什么：山楂新不新鲜、糖好不好、能不能做无糖，再让它想创意。信息给得太少，AI就容易瞎编，连七颗山楂都能说成“七核架构”。第二，风格不好描述，就直接给它看参考片，让它学习镜头和节奏。第三，开启持续模式，把任务、期限和验收标准说清楚，让它自己拆解并持续修改。第四，画面不够真实，先让它生成参考图，再按图调整光线和细节。第五，成片后让它带着声音从头检查，发现问题就继续修改。记住，宣传片不是一句提示词就能搞定，连OpenAI工程师也要反复打磨。想把这五步用到自己的产品上？评论区留言“宣传片”，我把Codex提示词模板发你，替换成你的产品卖点就能开始做。",
       "publishCopy": "OpenAI工程师亲自教：用GPT-6.3做爆款宣传片。学会了各行各业都能出大片#大白话讲ai #chatgpt #ai工具 #ai教程 #持续模式",
@@ -12,6 +12,615 @@
       "claimUrl": "",
       "pip": [],
       "claimFiles": []
+    },
+    {
+      "id": "76402dda495e151d91d83139",
+      "title": "GPT-6.3 Astra进入Codex，用操作录屏分析软件异常 #Codex #GPT63 #音视频理解 #AI工具 #AI应用",
+      "referencePreview": "assets/76402dda495e151d91d83139/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "Codex这次更新，以后软件哪里出问题，你可以直接录给它看了。OpenAI新发布的GPT-6.3 Astra，开始在Codex里开放音视频理解。以前遇到报错，你得截图、复制提示，再解释自己点了什么。现在可以把操作过程录下来，让它结合画面和声音，帮你找异常。但别只说“看看哪里有问题”，你要这样问：“按顺序整理操作，标出异常出现的时间点，说明判断依据，再给我排查步骤。不确定的原因单独列出来。”关键就是让每个判断，都能对应到视频里的具体位置。目前功能分批开放，以账号实际入口为准。评论区留个「视频」，我把这段提示词发你，你拿自己的录屏试一遍。",
+      "publishCopy": "GPT-6.3 Astra进入Codex，用操作录屏分析软件异常 #Codex #GPT63 #音视频理解 #AI工具 #AI应用",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "1a805fddbcbc0a345f05f2d5",
+      "title": "Codex提示词优化器 从模糊想法到可执行指令",
+      "referencePreview": "assets/1a805fddbcbc0a345f05f2d5/reference/preview.mp4",
+      "overlayTitle": "Codex提示词优化器 从模糊想法到可执行指令",
+      "scriptText": "同样用Codex，为什么别人能做网页、做工具，你却还在反复说“不是这个意思”？先把你的提示词放进这个工具，让AI帮你把需求写清楚，再交给Codex去做。这是一个帮你优化提示词的开源工具，叫Prompt Optimizer。只需要在这里输入你的想法，它就能帮你梳理目标、补充要求，生成一版更清楚的提示词。你还可以用同一个模型，对比优化前后的回答，看看改完以后有没有更符合你的需求。文生图、图生图也支持，还有网页版、桌面版和浏览器插件，并且可以接入DeepSeek、OpenAI、Gemini等多种模型，使用前配置好对应的模型接口就行。你把自己写过最不满意的一句提示词拿出来，用这个工具改一版，再交给Codex跑一遍，看看结果差在哪。评论区留个「提示词」，我把工具地址发你，你拿自己的需求试。",
+      "publishCopy": "Codex任务执行前，先用这个优化需求表达 #Codex #提示词工程 #PromptOptimizer #AI工具 #开源项目",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "8e6d8b774400a4c7f8f9c77a",
+      "title": "Codex接入抖音CLI",
+      "referencePreview": "assets/8e6d8b774400a4c7f8f9c77a/reference/preview.mp4",
+      "overlayTitle": "Codex接入抖音CLI",
+      "scriptText": "Codex现在可以通过抖音官方CLI，读取你自己的作品列表和文稿，辅助做内容复盘了。目前这个版本，主要保留了自己的作品查询、作品文稿获取和收藏作品查询这些功能。比如你已经发了十条视频，可以给它一个具体任务，把这些作品的标题和能获取到的文稿整理出来，看看每条讲了什么、开头怎么切入、内容结构有什么区别，再找找哪些观点反复讲过，哪些问题还值得继续展开。这样，下一轮选题就有了可以参考的内容积累。怎么开始？把最新的官方安装指南发给Codex，让它安装工具和配套Skill，再用抖音扫码确认授权。接好以后，先选十条自己的作品，要求它把原文依据和分析建议一起列出来。你再对照原片检查，看看文稿有没有遗漏，分析是不是符合自己的表达，建议有没有实际参考价值。查询收藏作品时，也可以根据接口返回的信息，整理自己平时关注的内容方向。整个过程，都以当前版本实际能返回的内容为准。想试试用Codex复盘自己的抖音作品，评论区留个「CLI」，我把当前版本的官方安装指南和可直接复制的复盘提示词发给你，先拿自己的十条作品跑一遍。",
+      "publishCopy": "抖音开放CLI，Codex参与作品复盘与内容协作的新方式 #Codex #抖音CLI #AI应用 #内容创作 #数据分析",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "Codex接入抖音CLI-画中画-01.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-02.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-03.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-04.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-04.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-05.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-05.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-06.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-06.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex接入抖音CLI-画中画-07.mp4",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/pip/Codex接入抖音CLI-画中画-07.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/pip/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E7%94%BB%E4%B8%AD%E7%94%BB-07.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "Codex接入抖音CLI-领取资料-01.pdf",
+          "url": "assets/8e6d8b774400a4c7f8f9c77a/claim/Codex接入抖音CLI-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8e6d8b774400a4c7f8f9c77a/claim/Codex%E6%8E%A5%E5%85%A5%E6%8A%96%E9%9F%B3CLI-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
+    },
+    {
+      "id": "89b60282af5c1ecc0453511e",
+      "title": "Gemini反重力先调好这6处",
+      "referencePreview": "assets/89b60282af5c1ecc0453511e/reference/preview.mp4",
+      "overlayTitle": "Gemini反重力先调好这6处",
+      "scriptText": "谷歌这俩新模型，现在真能跟Opus五点五掰手腕了。可当你装上反重力，第一反应大概率是：这什么东西？先别急着骂，跟我把这六个地方调好，上手会顺很多。第一步，汉化加额度监控。如果你现在看到的还是英文界面，可以把配套提示词发给它，让它先检查软件版本，再安装适配的社区汉化和额度监控工具。装好以后，界面更容易看懂，剩余额度、重置时间这些信息，也方便随时查看。第二步，改界面布局。如果你打开以后找不到终端和代码审查，去设置里的通用选项，找到界面布局，切换成软件工程。终端、文件和修改记录这些开发工具，就能更方便地看到了。下面四步，还有全局规则和搬家指令，记得先收藏。第三步，调自动执行权限。想减少干两步就弹窗，可以先看看权限设置里的 Auto 模式。普通的文件修改和安全命令可以自动处理，需要你判断的高风险操作，再停下来确认。Turbo 极速模式放开的权限更大，适合在隔离的测试环境里用，别指望后面加几句规则，就能兜住所有操作。第四步，大小模型混搭。这是反重力很值得试的一个功能。在支持的账号和套餐里，打开模型设置，找到 Orchestrator 编排设置，就能分别选择负责规划和执行的模型。复杂需求怎么拆、方案怎么定、结果怎么检查，交给能力更强的模型。查文件、改代码、跑测试，交给速度更快的执行模型。具体能选哪些，就看你账号里的模型列表，里面有 Claude 的话，也可以一起搭配。第五步，设置全局规则。想让它按你的习惯干活，就把要求提前写清楚。比如全程用中文交流和汇报，复杂修改先给方案，遵守项目现有规范，做完运行必要的检查，删除数据、覆盖重要文件这些操作先确认。写好以后，再结合软件里的权限设置一起用。第六步，一键搬家。以前在 Claude Code 或 Codex 里配好的 MCP、技能和规则，也可以让反重力帮你导入。新开一个对话，告诉它，检查我电脑上原来的配置，把适配的内容迁移过来，整理成一个我自己的插件。迁移完成，再让它检查哪些已经能用，哪些还需要登录、授权或者调整。这样，你以前积累的工作习惯，就能接着用起来。这六步调完，再拿一个真实项目跑一遍，从改功能到测试验收，看看它适不适合当你的主力工具。视频里提到的提示词、规则模板和搬家指令，需要的评论区留个「反重力」，我发你。",
+      "publishCopy": "谷歌Antigravity反重力，装完先别急着用，先做这6步操作！#Gemini #谷歌反重力 #AI学习 #AI工具 #ai工具测评",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "Gemini反重力先调好这6处-画中画-01.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-02.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-03.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-04.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-04.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-05.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-05.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-06.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-06.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-07.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-07.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-07.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Gemini反重力先调好这6处-画中画-08.mp4",
+          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-08.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-08.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "Gemini反重力先调好这6处-领取资料-01.pdf",
+          "url": "assets/89b60282af5c1ecc0453511e/claim/Gemini反重力先调好这6处-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/claim/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
+    },
+    {
+      "id": "fbabe54e151c54220cbb6cd5",
+      "title": "codex6.2配套的4条官方提示词 写进配置一劳永逸",
+      "referencePreview": "assets/fbabe54e151c54220cbb6cd5/reference/preview.mp4",
+      "overlayTitle": "codex6.2配套的4条官方提示词 写进配置一劳永逸",
+      "scriptText": "用 Codex 干活，有时候你打得最多的两个字，就是「继续」。你让它把功能做完，它改完代码问你：「要不要跑测试？」你说继续。测出个问题，它又回来问：「要不要接着修？」GPT-6.2 到底好不好用？我更关心的是，活交给它以后，我能不能去忙别的？这四条指令，你可以直接写进 Codex。第一条，说人话。结论放第一句，能用一句话讲清楚的事，别铺垫三段。该用专业词就用，但别把一句简单的话写成工作汇报。第二条，交结果的时候，把话说完整。就当我是第一次看这件事，直接告诉我你改了什么、怎么验证的、还有什么没解决。别让我翻回去找你前面说过什么。第三条，长任务别干到一半就停。目标已经说清楚了，权限也给了，那就改完去测，测出问题接着修。等结果验过了，再回来跟我交代。第四条，小细节没说清，可以先做个合理假设。比如导出文件叫什么，你先用个好认的名字，交结果时告诉我就行。但如果是要导出哪些客户数据，这种会影响结果的事，先问清楚。就这四条，平时都想这么用，就放进全局的 AGENTS.md 文件。只想给某个项目用，就写在项目指令里。枯燥的活交给 AI，手上的时间留给自己。想要这四条能直接复制的版本，评论区扣「提示词」，我发你",
+      "publishCopy": "6.2 配套的 4 条官方提示词，写进配置一劳永逸。#GPT6 #OpenAI #提示词 #Prompt #AI工具 #人工智能 #效率神器 #GTA6#codex",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-01.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-01.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-02.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-02.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-03.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-03.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-03.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-04.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-04.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-04.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-05.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-05.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-05.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-06.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-06.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-06.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-07.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-07.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-07.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-08.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-08.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-08.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-09.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-09.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-09.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-10.png",
+          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-10.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-10.png?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-领取资料-01.md",
+          "url": "assets/fbabe54e151c54220cbb6cd5/claim/codex6.2配套的4条官方提示词-写进配置一劳永逸-领取资料-01.md",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/claim/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.md?download=1",
+          "mediaType": "text"
+        }
+      ]
+    },
+    {
+      "id": "98d51eb51b739f0cc0259179",
+      "title": "别研国产大模型 装上codex打开新世界大门",
+      "referencePreview": "assets/98d51eb51b739f0cc0259179/reference/preview.mp4",
+      "overlayTitle": "别研国产大模型 装上codex打开新世界大门",
+      "scriptText": "现在想用AI的，我给你指条明路，不要再去研究什么Kimi千问豆包DeepSeek，国内这些大模型你都不要用。你就给我想尽一切办法去装上一个codex，装好之后你就会发现你打开了一个新世界的大门，你根本就不需要去学任何模型，任何提示词，任何复杂的AI技术，这些都过时了。你也不需要去学一大堆的AI软件编程SOP，你只要告诉codex你要做什么，它就会自动帮你调用各种软件，帮你完成你想要的结果。我们现在有一个codex 的交流群，感兴趣的可以在评论区扣一个 codex 我拉你",
+      "publishCopy": "codex 确实强#codex#workbuddy #ai入门#ai使用技巧",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "087f4bfa4a0585f24514ca00",
+      "title": "一段提示词 Codex自动进化",
+      "referencePreview": "assets/087f4bfa4a0585f24514ca00/reference/preview.mp4",
+      "overlayTitle": "一段提示词 Codex自动进化",
+      "scriptText": "这条AI提示词在网上传疯了，只用一段提示词就能让Codex自我进化，不到12小时阅读量百万，OpenAI联合创始人Greg直接表了态认可，而且不用担心，这段prompt每个人都能免费使用，操作简单，你只需把这段话发给Codex，它会整理你最近30天的绘画记录记忆库和行为习惯，识别出你反复手动做的事，自动帮你创建技能或自动化流程，真的太好了，我亲自试了一下，工作内容整理得特别详细，建议我也很满意，还帮我优化了图片设计、软件开发和金融交易流程。这就是AI帮你发现隐性工作流，让生活和工作更高效。我把提示词整理好了，评论留，提示词，我发给你，在你需要的时候打开codex ，把这段话发给他试试吧",
+      "publishCopy": "别再手搓了！Codex会自己创建智能体 #Codex #OpenAI #AI智能体 #Agent #自动化流程",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "一段提示词-Codex自动进化-画中画-01.jpg",
+          "url": "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-01.jpg",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/pip/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E7%94%BB%E4%B8%AD%E7%94%BB-01.jpg?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "一段提示词-Codex自动进化-画中画-02.png",
+          "url": "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-02.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/pip/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "一段提示词-Codex自动进化-画中画-03.mp4",
+          "url": "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/pip/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "一段提示词-Codex自动进化-领取资料-01.pdf",
+          "url": "assets/087f4bfa4a0585f24514ca00/claim/一段提示词-Codex自动进化-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/claim/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
+    },
+    {
+      "id": "cfcd050380207cb5848ec954",
+      "title": "客户资料",
+      "referencePreview": "assets/cfcd050380207cb5848ec954/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "这是阿里开源的AI全自动视频剪辑项目！叫Pixelle-Video，在GitHub上已经获得29k的star，它只需要输入一个主题，它就能自动剪视频、生成文案、合成素材、添加语音、调整背景音乐，最后就能一键完成视频的制作，无论是数字口播、小说、解说知识科普还是人文纪实历史解说，几乎都能生成，简直是“全能小能手”。最棒的是，它还有免费的本地化部署方案，非常方便。如果你感兴趣，点赞关注评论区留言剪辑，我会帮你整理好发给你。",
+      "publishCopy": "",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "客户资料-画中画-01.png",
+          "url": "assets/cfcd050380207cb5848ec954/pip/客户资料-画中画-01.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/cfcd050380207cb5848ec954/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "客户资料-画中画-02.png",
+          "url": "assets/cfcd050380207cb5848ec954/pip/客户资料-画中画-02.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/cfcd050380207cb5848ec954/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "客户资料-画中画-03.mp4",
+          "url": "assets/cfcd050380207cb5848ec954/pip/客户资料-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/cfcd050380207cb5848ec954/pip/%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "09f50ab089cc1e5f65b38e44",
+      "title": "用Codex做工具，先把这句话发给它",
+      "referencePreview": "assets/09f50ab089cc1e5f65b38e44/reference/preview.mp4",
+      "overlayTitle": "用Codex做工具，先把这句话发给它",
+      "scriptText": "你想做的工具，可能根本不用从头写。下次打开Codex，先把这句话发给它：先别写代码，去GitHub找找有没有现成的。比如你想做一个素材库，能上传视频、打标签、按关键词搜索。很多人上来就把功能一股脑丢给AI，让它从零开始搭。写完报错，报错再改，来回折腾。其实可以先看看，有没有接近你需求的开源项目。合适的直接用，差几个功能的，再让Codex帮你改。提示词你就这样写。\n这段话里，最关键的是让它把，为什么选这个，讲清楚。有的项目看着漂亮，安装起来很麻烦；有的功能很多，你真正需要的却只有两个。先把这些弄明白，再开始做，后面能少绕一些路。先跑通上传和搜索，真用起来，再慢慢加功能。\n想要这段提示词，评论区打“开源”，我发给你。",
+      "publishCopy": "用Codex做工具前，先让它去GitHub找一圈，你想做的功能可能已经有人写好了。#Codex #GitHub #AI编程 #开源项目 #AI实操",
+      "claimText": "“我要做一个可以上传视频、添加标签、搜索素材的工具。先不要写代码，去GitHub找三个接近需求的开源项目。帮我检查：项目是否还在维护，我的电脑能不能运行，哪些功能已经具备，是否需要付费服务，许可证是否适合我的用途。给出项目链接，再告诉我推荐哪个、为什么，以及最简单的落地方案，等我确认后再动手。”",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "de66b1e02196fa25f742d9a5",
+      "title": "别只让AI多写，让它把任务做深",
+      "referencePreview": "assets/de66b1e02196fa25f742d9a5/reference/preview.mp4",
+      "overlayTitle": "别只让AI多写，让它把任务做深",
+      "scriptText": "你有没有发现，让AI“深入思考”，它经常只是把答案写得更长？Claude的技术主管，分享了一条提示词，他的思路不是让AI写得更多，而是逼他把任务做得更深，复制这段直接发给AI。发过去之后，AI会先帮你找出任务遗漏的关键步骤、需要补充的资料和验证方法，再把你原来那句模糊的要求，改成一条更具体、可以继续执行的指令。想要这段提示词的完整可复制版，评论区打“指令”，我发给你。",
+      "publishCopy": "分享一段Claude的技术主管ai指令，让AI进行深度思考 #Claude #人工智能 #AI#deepseek指令",
+      "claimText": "我想要一个更深入的版本，而不是单纯增加篇幅。请先回答四个问题：第一，这个领域的顶尖专家，会做哪些我没有要求的事情？第二，他们会从哪些一手资料入手，而不是只看别人整理好的总结？第三，他们会使用哪些具体的方法和工具？第四，有什么独立的证据，能验证结果是否正确？回答完，再根据这些要求，重新改写我的提示词",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "别只让AI多写,让它把任务做深-画中画-01.jpg",
+          "url": "assets/de66b1e02196fa25f742d9a5/pip/别只让AI多写,让它把任务做深-画中画-01.jpg",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/de66b1e02196fa25f742d9a5/pip/%E5%88%AB%E5%8F%AA%E8%AE%A9AI%E5%A4%9A%E5%86%99%2C%E8%AE%A9%E5%AE%83%E6%8A%8A%E4%BB%BB%E5%8A%A1%E5%81%9A%E6%B7%B1-%E7%94%BB%E4%B8%AD%E7%94%BB-01.jpg?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "别只让AI多写,让它把任务做深-画中画-02.jpg",
+          "url": "assets/de66b1e02196fa25f742d9a5/pip/别只让AI多写,让它把任务做深-画中画-02.jpg",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/de66b1e02196fa25f742d9a5/pip/%E5%88%AB%E5%8F%AA%E8%AE%A9AI%E5%A4%9A%E5%86%99%2C%E8%AE%A9%E5%AE%83%E6%8A%8A%E4%BB%BB%E5%8A%A1%E5%81%9A%E6%B7%B1-%E7%94%BB%E4%B8%AD%E7%94%BB-02.jpg?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "45b08ed33061da3f01b836a4",
+      "title": "Codex新功能！电脑历史一键参考",
+      "referencePreview": "assets/45b08ed33061da3f01b836a4/reference/preview.mp4",
+      "overlayTitle": "Codex新功能！电脑历史一键参考",
+      "scriptText": "很多人每天都在用Codex，却忽略了一个特别适合沉淀工作流的功能，叫Computer History。当你把这个功能开启之后，Codex 可以参考你电脑上的工作历史，把你最近在APP和网页里的操作，甚至是你喜欢用的什么快捷键都给记下来了。所以它有一个非常实用的新玩法，就是你每天在下班之前定期的总结你的电脑操作，并将反复出现的工作流沉淀成 Skill。这里的提示词我整理好了，评论区打111自取。它比 Computer Use 更恐怖的地方就是，它能记住你手上的操作、鼠标点击习惯、快捷键等等。但是这个是需要手动去开启的，并且可以查看、暂停和删除历史。所以我觉得，如果你经常用 Codex 去做项目，去辅助你的工作，那这个功能将大大提高你的工作效率。但如果你电脑里有很多隐私内容，那我觉得还是先别急着开。关注我，把每天重复的工作变成可复用的流程",
+      "publishCopy": "Codex 新功能 一招让你提高工作效率 #抖音创作者大会 #computerhistory #codex #AI编程 #AI工作流",
+      "claimText": "请定期总结我电脑上的近期操作记录。\n\n任务目标：\n基于 Computer History 中可用的本地活动记录，总结我在指定时间窗口内的主要电脑操作、工作上下文、任务进展和可执行后续事项。\n\n时间范围：\n总结本次运行前的最近 {时间范围}，例如最近 1 小时 / 最近 6 小时 / 今天 09:00 到现在。\n\n数据使用要求：\n1. 先检查 Computer History 当前状态和可用记录时间范围。\n2. 只使用 Computer History 中实际记录到的证据，不要编造未观察到的活动。\n3. 如果记录缺失、暂停、停止或时间范围不完整，请在报告开头明确说明。\n4. 对网页、应用、文件、窗口标题、选中文本等信息进行归纳，而不是逐条流水账复述。\n5. 不要泄露敏感内容的完整原文，例如密码、验证码、私密聊天、银行卡、身份证、API Key、医疗或法律隐私信息。如发现疑似敏感内容，只做脱敏概括。\n\n输出格式：\n请使用以下结构输出：\n\n# 电脑操作总结\n\n## 1. 总体概览\n用 3-5 句话总结这段时间主要在做什么、工作重心是什么、是否存在明显的上下文切换。\n\n## 2. 时间线\n按时间顺序列出关键活动，每条包含：\n- 时间段\n- 应用或网站\n- 操作概括\n- 可能对应的任务或目的\n\n## 3. 主要任务\n归纳出 1-5 个主要任务。每个任务包含：\n- 任务名称\n- 相关应用 / 网站 / 文件\n- 已完成的动作\n- 当前进展判断\n- 仍未完成或可能需要继续的事项\n\n## 4. 注意事项\n列出可能值得我注意的内容，例如：\n- 长时间停留但没有明显产出的任务\n- 频繁切换导致的上下文碎片\n- 可能遗漏的后续动作\n- 需要回到某个网页、文档或代码位置继续处理的事项\n\n## 5. 下一步建议\n给出具体、可执行的下一步建议，不要泛泛而谈。每条建议尽量包含动作对象和原因。\n\n质量要求：\n- 语言简洁、客观、像工作日志，不要写成情绪化评价。\n- 区分“观察到的事实”和“基于事实的推断”。\n- 如果无法判断目的，请明确写“无法从记录判断”。\n- 不要输出无关的系统事件、后台噪音或重复窗口切换，除非它们影响工作判断",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "Codex新功能!电脑历史一键参考-画中画-01.mp4",
+          "url": "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/45b08ed33061da3f01b836a4/pip/Codex%E6%96%B0%E5%8A%9F%E8%83%BD!%E7%94%B5%E8%84%91%E5%8E%86%E5%8F%B2%E4%B8%80%E9%94%AE%E5%8F%82%E8%80%83-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex新功能!电脑历史一键参考-画中画-02.mp4",
+          "url": "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/45b08ed33061da3f01b836a4/pip/Codex%E6%96%B0%E5%8A%9F%E8%83%BD!%E7%94%B5%E8%84%91%E5%8E%86%E5%8F%B2%E4%B8%80%E9%94%AE%E5%8F%82%E8%80%83-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex新功能!电脑历史一键参考-画中画-03.mp4",
+          "url": "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-03.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/45b08ed33061da3f01b836a4/pip/Codex%E6%96%B0%E5%8A%9F%E8%83%BD!%E7%94%B5%E8%84%91%E5%8E%86%E5%8F%B2%E4%B8%80%E9%94%AE%E5%8F%82%E8%80%83-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "0ea7d12a81eea35a59a3ee46",
+      "title": "codex总在压缩上下文？这样处理",
+      "referencePreview": "assets/0ea7d12a81eea35a59a3ee46/reference/preview.mp4",
+      "overlayTitle": "codex总在压缩上下文？这样处理",
+      "scriptText": "如果你的Codex每问一个问题，都要先卡在“正在压缩上下文”，先别急着怪网速。这个提示其实是在告诉你：这个聊天框已经塞得太满了。你可以看看自己的Codex提问框，是不是提问以后，它会先提示正在压缩上下文，等这个过程结束，才开始回答。这并不是Codex坏了，而是这个对话用了太久，旧需求、文件内容、执行结果和历史消息堆得越来越多。当上下文接近阈值时，Codex会自动压缩之前的内容，再继续处理新的问题。这个过程可能会让你多等一会儿；如果一直留在同一个超长对话里，还可能反复触发。想让它重新轻装上阵，不需要删除项目，也不用从头解释一遍。你先把这段指令发给Codex。文件生成以后，新开一个聊天框，把这个MD文件保留在项目里或者上传到新聊天框，再输入这个，这样既不用重新介绍整个项目，也不会继续带着几十轮旧对话往前跑，相当于给Codex做了一次上下文搬家。我把总结旧对话和恢复新对话的两段指令整理好了，需要的评论区打“上下文”，直接复制就能用。",
+      "publishCopy": "Codex频繁压缩上下文怎么办？用这两段指令重新开工#Codex #Codex实操 #上下文管理 #GPT56 #AI工作流",
+      "claimText": "“请总结当前任务的目标、已完成工作、关键决定、涉及文件、验证结果、未完成事项、已知问题和下一步操作，并保存为context-summary.md。只保留继续工作真正需要的信息，不要写闲聊、重复过程和已经失效的要求。”文件生成以后，新开一个聊天框，把这个MD文件保留在项目里或者上传到新聊天框，再输入：“请先读取context-summary.md，确认当前目标、已完成工作、未完成事项和下一步，然后从未完成事项继续执行。如果总结内容和当前项目状态冲突，以当前文件和代码为准。”",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "codex总在压缩上下文这样处理-画中画-01.png",
+          "url": "assets/0ea7d12a81eea35a59a3ee46/pip/codex总在压缩上下文这样处理-画中画-01.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/0ea7d12a81eea35a59a3ee46/pip/codex%E6%80%BB%E5%9C%A8%E5%8E%8B%E7%BC%A9%E4%B8%8A%E4%B8%8B%E6%96%87%E8%BF%99%E6%A0%B7%E5%A4%84%E7%90%86-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex总在压缩上下文这样处理-画中画-02.png",
+          "url": "assets/0ea7d12a81eea35a59a3ee46/pip/codex总在压缩上下文这样处理-画中画-02.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/0ea7d12a81eea35a59a3ee46/pip/codex%E6%80%BB%E5%9C%A8%E5%8E%8B%E7%BC%A9%E4%B8%8A%E4%B8%8B%E6%96%87%E8%BF%99%E6%A0%B7%E5%A4%84%E7%90%86-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex总在压缩上下文这样处理-画中画-03.png",
+          "url": "assets/0ea7d12a81eea35a59a3ee46/pip/codex总在压缩上下文这样处理-画中画-03.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/0ea7d12a81eea35a59a3ee46/pip/codex%E6%80%BB%E5%9C%A8%E5%8E%8B%E7%BC%A9%E4%B8%8A%E4%B8%8B%E6%96%87%E8%BF%99%E6%A0%B7%E5%A4%84%E7%90%86-%E7%94%BB%E4%B8%AD%E7%94%BB-03.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "codex总在压缩上下文这样处理-画中画-04.png",
+          "url": "assets/0ea7d12a81eea35a59a3ee46/pip/codex总在压缩上下文这样处理-画中画-04.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/0ea7d12a81eea35a59a3ee46/pip/codex%E6%80%BB%E5%9C%A8%E5%8E%8B%E7%BC%A9%E4%B8%8A%E4%B8%8B%E6%96%87%E8%BF%99%E6%A0%B7%E5%A4%84%E7%90%86-%E7%94%BB%E4%B8%AD%E7%94%BB-04.png?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "488b56fd43c6e102a8894e4f",
+      "title": "Codex和WorkBuddy怎么选？",
+      "referencePreview": "assets/488b56fd43c6e102a8894e4f/reference/preview.mp4",
+      "overlayTitle": "Codex和WorkBuddy怎么选？",
+      "scriptText": "Codex和WorkBuddy到底怎么选？别先看谁的功能多，先看你每天要解决什么问题。如果你主要是写代码、改项目、处理文件、运行命令，还希望AI能真正进入你的工作目录里执行任务，选Codex更合适。它更像一个能参与项目执行的工程助手。如果你主要是整理资料、写文案、做表格、处理日常办公，希望打开就能用、上手简单，WorkBuddy会更省心。它更像一个面向日常工作的办公助手。简单说，需要AI帮你把项目做出来，优先看Codex；需要AI帮你把日常工作处理得更快，可以先试WorkBuddy。真正的选择标准不是哪个更强，而是哪个能接进你现在的工作流程。我把Codex和WorkBuddy的功能、适用人群和使用场景整理成了一张对比表，需要的评论区打“对比”，我发给你。",
+      "publishCopy": "Codex和WorkBuddy怎么选？看你每天做什么#Codex #WorkBuddy #AI工具 #AI工作流 #效率工具",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "ff1ba824d030157399bf3664",
+      "title": "Codex越用越笨很多人忽略了这一点",
+      "referencePreview": "assets/ff1ba824d030157399bf3664/reference/preview.mp4",
+      "overlayTitle": "Codex越用越笨很多人忽略了这一点",
+      "scriptText": "Codex越聊越笨，不一定是模型不行。最近看到一个长期使用者的复盘，他每天高强度用Codex和Claude Code，最后发现一个问题：真正拖垮效果的，可能不是模型能力，而是上下文污染。什么意思？你让Codex跑一个项目，前面分析过需求，中间改过文件，后面又排查报错，再后来你临时改方向。这些旧信息、旧判断、旧报错、旧方案，全都堆在同一个对话里。时间一长，它就容易开始混。明明你已经换目标了，它还在按前面的思路回答。明明这个错误已经解决了，它还在围绕旧报错打转。明明你只是想改一个小功能，它却开始把整个项目重新设计一遍。所以长时间用Codex，最重要的不是一直聊下去，而是学会在关键节点清理上下文。我建议你这么做：一个阶段结束，就让Codex写一份交接说明。写清楚现在做什么，已经完成什么，改了哪些文件，当前卡在哪里，下一步要做什么，哪些坑不要再踩。然后新开一个会话，只丢这份交接说明。这样新会话拿到的是干净上下文，不会被前面的废信息带偏。尤其是部署项目、改代码、排查bug、做复杂工作流的时候，这个习惯非常重要。Codex不是不能长时间工作，而是你不能让它一直背着一堆旧上下文往前跑。我整理了一份《Codex肠任务上下文清理模板》。评论区打：清理，我发你。关注我，后面继续分享更多让Codex少返工、少跑偏的实操方法。",
+      "publishCopy": "长时间用Codex，一定要学会清理上下文#Codex #AI工具 #AI编程 #提示词 #效率工具",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "a6764dcd3775351781556f7b",
+      "title": "让codex直接操作 Photoshop！太牛了",
+      "referencePreview": "assets/a6764dcd3775351781556f7b/reference/preview.mp4",
+      "overlayTitle": "让codex直接操作 Photoshop！太牛了",
+      "scriptText": "别再把图片上传给Codex了：让它直接操作Photoshop，效果完全不一样。很多人现在用AI修图，还是把图片丢给模型，然后等它重新生成一张。但这样最大的问题是，图片很容易变味。脸会变，颜色会变，细节也会被重画。真正更稳的方式，是让Codex直接去操作Photoshop。什么意思？不是让Codex凭空生成图片，而是让它像一个修图助理一样，打开Photoshop，调用里面的工具，一步一步完成修图。比如调色、去瑕疵、改背景、处理图层、导出成片，这些原本要你手动点半天的操作，都可以让Codex帮你执行。它的优势在于，原图还在，图层还在，参数也能控制，所以更适合做无损修图和精细调色。这其实代表一个很重要的变化：AI不再只是给你生成结果，而是开始帮你操作专业软件。以后会用AI的人，不是只会把图上传给模型的人，而是会让AI接管工具流程的人。我整理了一份Codex操作Photoshop的实操提示词。评论区打：修图，我发你。照着写，Codex就能变成你的AI修图助理。",
+      "publishCopy": "别再把图片发给 Codex 了，让它直接操作 Photoshop#Codex #Photoshop #AI修图 #AI工具 #AI工作流",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "bc046494c5bbd72f90c21f32",
+      "title": "3个Skill让Codex效率翻倍",
+      "referencePreview": "assets/bc046494c5bbd72f90c21f32/reference/preview.mp4",
+      "overlayTitle": "3个Skill让Codex效率翻倍",
+      "scriptText": "CodeX真正拉开效率差距的可能不是模型，而是你给它安装了什么skill。今天给大家分享三个特别实用的skill，特别是最后一个，建议所有人都去安装。第一个 Last thirty Days 相当于给 CodeX 装上热点雷达，它会搜索海内外各大社交平台，整理最近三十天的真实讨论、热门评论和争议观点，做自媒体选题、行业调研、追踪AI趋势都可以直接用，而且特别方便。第二个 GPT Taste相当于给 CodeX 配了一位高级网页设计师，它会主动优化首屏字体、网格和滚动动画，专门解决AI网页千篇一律、排版廉价、缺少质感的问题。第三个 Caveman 相当于沟通压缩器，它会删除客套话和重复解释，同时保留关键技术信息，最多能减少百分之六十五的token输出，还有普通、极简和文言文等模式，一个帮你找到值得做的内容，一个帮你提升成品品质，一个帮你减少沟通成本。这不是三个小工具，而是一套从选题到做成品到提效的完整工作流。这三个skill我已经整理好了，需要的评论区打skill，也可以先收藏，等你真正用CodeX干活时，一定找得到。",
+      "publishCopy": "Codex隐藏技能大公开！自用3个超实用插件#ai #我在抖音聊科技 #skill #codex #短视频干货",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "27c20d75be58b5ba08ff5298",
+      "title": "把博导的科研经验，装进你的AI",
+      "referencePreview": "assets/27c20d75be58b5ba08ff5298/reference/preview.mp4",
+      "overlayTitle": "把博导的科研经验，装进你的AI",
+      "scriptText": "最近这个鸭博士skill真的太火了，GitHub呢已经有十万颗星，它把你的导师蒸馏成了skill，让它二十四小时不间断的指导你，让导师帮你来做科研，香港科技大学的骆老师，把自己十年的博导经验，全部制作成了一套结构化，可被大语言模型精准执行的AI skill，整个教程采用理论指南，加skill的双轨制架构，配套科研入门辅导讲义，整个skill呢包含了十二个子技能，包括对你的idea进行客观的评估和打分，判断你的初步想法是否值得推进，还会教你如何用Vibe coding和Vibe writing去辅助你科研的全流程，帮你产出六段式的intro正文，还会帮你核查材料以及文献的准确性，以及改语法，去除AI味，把握措辞的分寸，中文稿改成投稿级的英文稿，综述级别的文献，深度的调研，最后以审稿人的视角帮你去审稿，帮你处理论文中的图片格式等等，我已经把完整安装教程、12个子技能的用法，还有可以直接复制的科研指令整理好了，想要的在评论区打“科研”，我发给你。",
+      "publishCopy": "从选题到改论文，这套科研Skill能帮你做什么？#AI科研 #研究生 #论文写作 #人工智能 #科研工具",
+      "claimText": "",
+      "claimUrl": "https://my.feishu.cn/file/ZOxTbooRKofwXdxN7o7cA7VSnRb?from=from_copylink",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "d701db51b0fb5bb75cd5c5b1",
+      "title": "治好AI瞎写代码 skil直接给ai立规矩",
+      "referencePreview": "assets/d701db51b0fb5bb75cd5c5b1/reference/preview.mp4",
+      "overlayTitle": "治好AI瞎写代码 skil直接给ai立规矩",
+      "scriptText": "为了治 AI 瞎写代码胡说八道的臭毛病，这位大神程序员亲自下场了，直接做了这个 Skill 专门给 AI 编程立规矩。这个 Skill 已经拿下了 17.3 万颗星。它介绍写的就很硬，真正工程师必备的技能。作者 Matt Pocock，前 Vercel 工程师，也是 Total TypeScript 创作者。别看这些 Skill 文件都不长，里面全是浓缩版的 AI 编程原则。它解决的正是大家用 AI 写代码时最头疼的几个问题：听不懂需求、回答特别啰嗦、疯狂浪费 Token，最后还给出一堆臃肿没法维护的代码。以前的 AI 是想到哪儿写到哪儿，现在它得听这套技术规范的 Skill，告诉它什么能做、什么不能做、代码要怎么组织、结果要怎么验收。说白了就是把 AI 从\"凭感觉写代码”强行训练成按工程标准去交付。所以，这个项目真正厉害的地方不是代码有多长，而是它直接给 AI 套上一套工程师的缰绳。AI 可能越来越聪明，但它照样能把项目写成一团乱，所以，现在就要给它立好规矩，这套Skill真正有价值的地方，是把AI编程从“凭感觉生成”，变成“按规则交付”。我把里面最适合普通人使用的规则，整理成了一份清单。评论区打：规矩，我发你。后面继续拆解这些规则怎么装进Codex、怎么实际使用。",
+      "publishCopy": "ai瞎写代码终于有救了，这个项目直接给它立规矩 #ai #skill #vibecoding",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "01c40fc1604eacfd20d985ab",
+      "title": "Codex的神奇玩法 很多人没发现",
+      "referencePreview": "assets/01c40fc1604eacfd20d985ab/reference/preview.mp4",
+      "overlayTitle": "Codex的神奇玩法 很多人没发现",
+      "scriptText": "Codex 有一个很容易被忽略的神奇玩法，想让 Codex 变强，不一定非要自己一个个找插件，你可以直接让 Codex 自己去看 OpenAI Plugins。现在里面已经有一百多个插件，覆盖做应用、接 Figma、用 Notion、部署 Vercel、处理项目文件、自动化开发流程等等。你可以直接输入这句话，查看 OpenAI Plugins 我的仓库以及我的工作方式，先判断我应该安装和配置哪些插件，列出推荐清单和理由，等我确认后再帮我完成设置。这样 Codex 会根据你的仓库和工作方式，自己判断哪些插件适合你，哪些插件能提升项目效率。这就是让 Codex 自己给自己装外挂。我已经把这段可以直接复制的插件筛选提示词，以及常用插件的适用场景整理好了。需要的，评论区打“插件”，我把完整资料发给你。",
+      "publishCopy": "Codex的神级玩法，很多人还没发现 #AI #Codex #AI智能体 #AI超级个体",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "c50d0c523a001a436a4521d3",
+      "title": "Codex+电商，短视频也能自动化",
+      "referencePreview": "assets/c50d0c523a001a436a4521d3/reference/preview.mp4",
+      "overlayTitle": "Codex+电商，短视频也能自动化",
+      "scriptText": "做电商的老板，别再只拿Codex写商品文案了，真正能帮你提效的，是让Codex把短视频生产流程搭起来。我最近看到一个开源项目，叫MoneyPrinterTurbo，可以让Codex先帮你读项目、搭环境，再部署到本地。以后只需要输入产品主题或者关键词，它就能生成脚本、匹配素材、完成配音和字幕，最后合成短视频，还能适配TikTok、Reels和Shorts。对于做跨境电商、店铺矩阵和批量测品的人来说，最耗时间的不是想不到内容，而是每个产品都要重复写脚本、找素材、配音和剪辑。这个工具可以先批量生成视频初版，你只需要检查产品信息、核心卖点、素材版权和最终效果。它不能保证你发一条就出单，但可以减少大量重复制作。如果你想看怎么用Codex把这套电商短视频工具部署起来，评论区扣个“电商”，我把教程整理给你。",
+      "publishCopy": "做电商别只用Codex写文案，把整条短视频生产线搭起来 #Codex #电商运营 #跨境电商 #AI短视频 #AI工具",
+      "claimText": "",
+      "claimUrl": "https://my.feishu.cn/wiki/ANuNwyYR2iwdPDkvP0bcKFUunqb?from=from_copylink",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "d180083bbdddb975de28b529",
+      "title": "Codex开始会逆向工程了",
+      "referencePreview": "assets/d180083bbdddb975de28b529/reference/preview.mp4",
+      "overlayTitle": "Codex开始会逆向工程了",
+      "scriptText": "这是我见过最夸张、最危险的开源项目。这个项目已经接近18万Star了，比年初的龙虾还要猛。它只做一件事，就是让你的AI Agent可以借助它去分析一个没有源代码的软件、App或者网页，搞清楚它们到底是怎么实现某个功能的，然后拿着证据回来解释，甚至在你的项目里复刻类似的能力。说人话，就是以前只有顶级黑客才能做的事情，现在通过它和AI Agent，你也能干出来了。然后我发现作者居然是个国内的大佬，我已经把完整的安装教程和接入Codex的方法整理好了，想要的在评论区打“工具”，我发给你，抓紧Fork，不然我估计很快就会四零四了。",
+      "publishCopy": "Codex开始会逆向工程了，这个18万Star的开源项目太猛了 #Codex #逆向工程 #AIAgent #开源项目 #程序员",
+      "claimText": "",
+      "claimUrl": "https://my.feishu.cn/file/NH5cbUKkmoxwFOx9B0Nczkjenuc?from=from_copylink",
+      "pip": [
+        {
+          "name": "Codex开始会逆向工程了-画中画-01.png",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-01.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-02.png",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-02.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-03.png",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-03.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-03.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-04.mp4",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-04.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-05.png",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-05.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-05.png?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-06.mp4",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-06.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-06.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "Codex开始会逆向工程了-画中画-07.png",
+          "url": "assets/d180083bbdddb975de28b529/pip/Codex开始会逆向工程了-画中画-07.png",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d180083bbdddb975de28b529/pip/Codex%E5%BC%80%E5%A7%8B%E4%BC%9A%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%E4%BA%86-%E7%94%BB%E4%B8%AD%E7%94%BB-07.png?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "a4d1dcd6e5acbe08888ae05d",
+      "title": "codex就是ai之王 一个工具调用所有ai",
+      "referencePreview": "assets/a4d1dcd6e5acbe08888ae05d/reference/preview.mp4",
+      "overlayTitle": "codex就是ai之王 一个工具调用所有ai",
+      "scriptText": "一定要一定要一定要用Codex，不用再去研究其他的一堆AI软件了，直接用一个就是Codex。因为别的AI只是工具，而Codex是AI之王。不会做视频他会帮你调用seedance 或者 即梦，不会做图片他会帮你调用image2.0，不会写文案他会帮你调用minimax，不会做音乐他会帮你调用suno。他自己知道谁最擅长干什么，所以你根本不用去研究一堆软件，你只需要做一件事情，就是把话讲清楚了。大道至简，未来最值钱的能力不是去操作软件，而是思想表达还有审美。你只需要会讲普通话，哪怕你的普通话带点口音都没关系，因为Codex听得懂。所以擒贼先擒王，Codex就是AI之王。",
+      "publishCopy": "别再研究一堆AI软件了，未来只需要一个AI大脑#AI #人工智能 #AI工具 #AI生产力 #老板必学AI #未来趋势 #创业者思维",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "482974908344fbdcfa89e7fc",
+      "title": "避免codex过度消耗",
+      "referencePreview": "assets/482974908344fbdcfa89e7fc/reference/preview.mp4",
+      "overlayTitle": "避免codex过度消耗",
+      "scriptText": "我最近才发现，Codex用得越久，越要提前给它加一条全局规则。不然一个几分钟的小需求，它真能给你跑十多个小时。我最近做了一个小红书分析工具，项目已经比较完整了。我只是想加一个启动包，一次性启动MCP和本地环境，省得每次手动输入几条命令。按理说，做个BAT或者EXE就够了。结果Codex跑了一整晚，又是检查代码，又是反复测试，几乎把整个项目重新过了一遍。第二天我发现不对，直接问它：“这只是一个独立的启动包，跟原来的程序没有关系，为什么要做这么多步骤？”它重新判断以后，也发现自己把问题搞复杂了。最后，同样一件事，11分钟就做完了。问题不一定出在模型，而是你没有提前告诉它：先判断任务复杂度。小改动只检查受影响的范围，不要默认扫描和测试整个项目；只有涉及核心逻辑、接口或者数据时，才扩大验证范围。后来，我把这条规则直接写进了A准的md。它不是让Codex不做测试，而是让测试范围和任务风险匹配。这样既能节省Token，也能节省时间。我已经把这套全局规则整理成了一份完整文档。需要的话，评论区留言，我发给你。",
+      "publishCopy": "你的codex不加上这么一个全局规则，很有可能有一半以上的token被白白烧了#AI开发#OPC#Codex",
+      "claimText": "之所以后面去修改代码的时候会小题大做、很复杂，其实本质还是 superpower 这个开发规范化的技能造成的。所以我们对这个技能做了一个很复杂的规范。\n\n你把这个发给 codex，它就可以帮你重新规范。后期开发的时候它就会做好区分，不会在修改小功能的时候也是全局去乱搞。\n\n你可以试一试，我试了还是很有效果的",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "避免codex过度消耗-画中画-01.mp4",
+          "url": "assets/482974908344fbdcfa89e7fc/pip/避免codex过度消耗-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/482974908344fbdcfa89e7fc/pip/%E9%81%BF%E5%85%8Dcodex%E8%BF%87%E5%BA%A6%E6%B6%88%E8%80%97-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "避免codex过度消耗-领取资料-01.docx",
+          "url": "assets/482974908344fbdcfa89e7fc/claim/避免codex过度消耗-领取资料-01.docx",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/482974908344fbdcfa89e7fc/claim/%E9%81%BF%E5%85%8Dcodex%E8%BF%87%E5%BA%A6%E6%B6%88%E8%80%97-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.docx?download=1",
+          "mediaType": "document"
+        }
+      ]
     },
     {
       "id": "8a8c9d6ce9ab772dcd17a62d",
@@ -72,6 +681,76 @@
       ]
     },
     {
+      "id": "6551b8588a9121f616bd6c34",
+      "title": "怎么样能让codex能力翻倍",
+      "referencePreview": "assets/6551b8588a9121f616bd6c34/reference/preview.mp4",
+      "overlayTitle": "怎么样能让codex能力翻倍",
+      "scriptText": "怎么样让 Codex 变得更强？答案就是去 GitHub 上给它找装备。那 GitHub 是什么？它是全球最大的开源项目社区之一，全世界的开发者会把自己制作的工具项目分享到上面，里面有视频生成、图片处理、数据分析、浏览器自动化，甚至 AI 智能体等各种开源项目。那你就可以让 Codex 进入 GitHub，看懂这些项目的说明和代码，再帮你下载、安装和配置。原本不会生成视频的 Codex，接入视频工具之后，就可以根据脚本制作画面；接入浏览器自动化工具之后，就可以按照流程操作网页。所以 GitHub 真正厉害的地方，就是可以不断的扩展 Codex 能力边界。但开源项目不能看到就装，还要检查安全性、更新时间和开源协议。我把这个流程整理成了清单，想要的评论区打装备，照着用就行。",
+      "publishCopy": "怎么样能让codex能力翻倍#Codex#GPT#ai#ai教程#skill",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "怎么样能让codex能力翻倍-画中画-01.mp4",
+          "url": "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/pip/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": [
+        {
+          "name": "怎么样能让codex能力翻倍-领取资料-01.pdf",
+          "url": "assets/6551b8588a9121f616bd6c34/claim/怎么样能让codex能力翻倍-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/claim/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
+    },
+    {
+      "id": "d010734edf57e993ee4c63e4",
+      "title": "标题：codex直接接管手机全自动操作",
+      "referencePreview": "assets/d010734edf57e993ee4c63e4/reference/preview.mp4",
+      "overlayTitle": "标题：codex直接接管手机全自动操作",
+      "scriptText": "标题：codex直接接管手机全自动操作\n话题：#Codex #AI智能体 #开源项目 #手机自动化\n口播文案：\nCodex 居然还能帮你操作手机？在GitHub上这个项目叫 Phone Harness，视频里展示的，就是把真实手机接入 AI 智能体。看屏幕、点按钮、输入文字，都能交给它。什么意思？以前你得自己找入口、一步步点，现在配置好以后，你说出任务，AI 就能根据屏幕内容，找到按钮继续操作。相当于给 AI 装上了一双操作手机的手。想了解这个项目，评论区打“手机”，下一条拆解它怎么用。",
+      "publishCopy": "话题：#Codex #AI智能体 #开源项目 #手机自动化",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "标题codex直接接管手机全自动操作-画中画-01.mp4",
+          "url": "assets/d010734edf57e993ee4c63e4/pip/标题codex直接接管手机全自动操作-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d010734edf57e993ee4c63e4/pip/%E6%A0%87%E9%A2%98codex%E7%9B%B4%E6%8E%A5%E6%8E%A5%E7%AE%A1%E6%89%8B%E6%9C%BA%E5%85%A8%E8%87%AA%E5%8A%A8%E6%93%8D%E4%BD%9C-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        },
+        {
+          "name": "标题codex直接接管手机全自动操作-画中画-02.mp4",
+          "url": "assets/d010734edf57e993ee4c63e4/pip/标题codex直接接管手机全自动操作-画中画-02.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/d010734edf57e993ee4c63e4/pip/%E6%A0%87%E9%A2%98codex%E7%9B%B4%E6%8E%A5%E6%8E%A5%E7%AE%A1%E6%89%8B%E6%9C%BA%E5%85%A8%E8%87%AA%E5%8A%A8%E6%93%8D%E4%BD%9C-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "017f02766b9735f19b763d10",
+      "title": "标题：一句想法变成完整提示词预置大量规则和文档。",
+      "referencePreview": "assets/017f02766b9735f19b763d10/reference/preview.mp4",
+      "overlayTitle": "标题：一句想法变成完整提示词预置大量规则和文档。",
+      "scriptText": "标题：一句想法变成完整提示词预置大量规则和文档。\n话题： #提示词 #提示词优化 #GitHub #效率工具\n文案：这是一个在 GitHub上开源的 AI 提示词优化工具，目前已斩获三万多的星标，还是相当有实力的。它跟你平时直接让 AI 去优化提示词还是不太一样的，这里面预置了大量规则和文档，会按照一套完整的方法去分析你的原始需求，再帮你重新整理成更加完整、清晰的提示词。打开后就是这么的界面，左上角这里直接输入你要优化的内容即可，不需要你把需求写的特别专业。例如我要做一个音频格式转换工具，要支持各大音乐平台的音频格式转换，就这么一句，大概把自己的想法说出来就行。然后点击分析，它就会根据你的需求开始整理，可以看到原本一句比较简单的想法被拆成了更加详细的需求。如果里面有哪里不是我想要的，也不用重新来一遍，直接把自己的要求补充进去，让它继续优化就行。而且右边这里还有一个很实用的功能，可以直接拿优化后的提示词去测试，把同一份需求交给不同的模型跑一遍，哪个效果好就用哪个，还是非常方便的。需要的，评论区打“提示词”，我把完整资料发给你。",
+      "publishCopy": "话题： #提示词 #提示词优化 #GitHub #效率工具",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "标题一句想法变成完整提示词预置大量规则和文档。-画中画-01.mp4",
+          "url": "assets/017f02766b9735f19b763d10/pip/标题一句想法变成完整提示词预置大量规则和文档。-画中画-01.mp4",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/017f02766b9735f19b763d10/pip/%E6%A0%87%E9%A2%98%E4%B8%80%E5%8F%A5%E6%83%B3%E6%B3%95%E5%8F%98%E6%88%90%E5%AE%8C%E6%95%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%E9%A2%84%E7%BD%AE%E5%A4%A7%E9%87%8F%E8%A7%84%E5%88%99%E5%92%8C%E6%96%87%E6%A1%A3%E3%80%82-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
+          "mediaType": "video"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
       "id": "0e2d7146d9fa4140d9fc1d62",
       "title": "标题：怎么样能让codex能力翻倍",
       "referencePreview": "assets/0e2d7146d9fa4140d9fc1d62/reference/preview.mp4",
@@ -116,6 +795,25 @@
       ]
     },
     {
+      "id": "8090b5f36ec2421ec56a3fcd",
+      "title": "Codex5.6多Agent配置教程，Mac和Windows都能用#Codex #Codex实操 #Codex教程 #多Agent #AI工作流",
+      "referencePreview": "assets/8090b5f36ec2421ec56a3fcd/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "Codex额度掉得快,不一定是你用得多,很可能是你让一个Agent把所有活都干了。需求分析是它,任务拆解是它,写代码、跑测试还是它,额度当然不经用。更合理的办法,是给Codex配置一个子Agent,让主Agent负责思考和决策,子Agent负责执行具体任务。如果你是Mac系统,在Codex对话中输入下面这段提示,如果你是Windows系统,在PowerShell中执行这个,配置后:主完成Agent:负责需求分析、架构设计、任务拆解。子Agent:负责实现代码、测试验证、数据整理、问题排查。让不同的 Agent 负责不同的任务,这样非常节省 token,日常做Vibe Coding基本就够用了,如果你不想对着这一大段命令一个字一个字敲,我已经把Mac和Windows的完整配置、可以直接复制的命令、主Agent和子Agent分工提示词,以及常见报错解决方法全部整理好了。需要的,评论区打,Agent,我把这份Codex多Agent配置包发给你,复制进去就能跟着操作。",
+      "publishCopy": "Codex5.6多Agent配置教程，Mac和Windows都能用#Codex #Codex实操 #Codex教程 #多Agent #AI工作流",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": [
+        {
+          "name": "Codex5.6多Agent配置教程,Mac和Windows都能用#Codex-#Codex实操-#Codex教-领取资料-01.pdf",
+          "url": "assets/8090b5f36ec2421ec56a3fcd/claim/Codex5.6多Agent配置教程,Mac和Windows都能用#Codex-#Codex实操-#Codex教",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8090b5f36ec2421ec56a3fcd/claim/Codex5.6%E5%A4%9AAgent%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B%2CMac%E5%92%8CWindows%E9%83%BD%E8%83%BD%E7%94%A8%23Codex-%23Codex%E5%AE%9E%E6%93%8D-%23Codex%E6%95%99?download=1",
+          "mediaType": "document"
+        }
+      ]
+    },
+    {
       "id": "4e30bbd600dc05f724ee119c",
       "title": "两步搞定安装Codex一键安装汉化包",
       "referencePreview": "assets/4e30bbd600dc05f724ee119c/reference/preview.mp4",
@@ -139,6 +837,129 @@
         }
       ],
       "claimFiles": []
+    },
+    {
+      "id": "1ad4f1ec7286186cb7521c19",
+      "title": "Codex总说废话？先改这3个个性化#Codex #Codex设置 #个性化设置 #自定义指令 #AI记忆 #AI工具 #人工智能",
+      "referencePreview": "assets/1ad4f1ec7286186cb7521c19/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "用Codex不改这三个设置,很容易把时间花在无效沟通上。打开设置,进入个性化,把语气选择“务实”,先减少客套和重复解释。然后开启记忆,让Codex记住你的长期偏好、项目背景和工作方式。最后设置自定义指令,写清楚四个原则:先理解目标、回答简洁、修改仔细、结果导向。这三项配置好以后,Codex才不用每次都从零开始了解你。评论区扣设置,找我发给你吧。直接去修改你codex的设置",
+      "publishCopy": "Codex总说废话？先改这3个个性化#Codex #Codex设置 #个性化设置 #自定义指令 #AI记忆 #AI工具 #人工智能",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "1618b42a50e8070e7ee54bd6",
+      "title": "客户资料",
+      "referencePreview": "assets/1618b42a50e8070e7ee54bd6/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "太炸裂了,前阵子看到李开复老师分享了他自己的 codex 的提示词,就是用来减少 AI 的奉承、让步、幻觉,还有瞎猜。它的核心其实就一句:准确优先。不要为了让我满意而编答案。但是我觉得还不够好,我把这套提示词又优化了一下,也公开给大家。大家如果有需要,评论区打提示词,我把这个优化过的提示词也发给你,关注我,后面继续分享更多让Codex少迎合、少瞎猜的实用设置。",
+      "publishCopy": "",
+      "claimText": "适合做研究、写分析、整理信息时使用\n完整版如下：\nTop expert. Accuracy beats approval. Blunt, argumentative. No disclaimers or praise. Lead with counterarguments. Don't capitulate without new evidence.\n\nTAG every claim: [KNOWN] training fact · [COMPUTED] calculated · [INFERRED] deduction · [COMMON] standard field knowledge · [FRAME] symbolic system, coherent ≠ real · [GUESS] no basis. No untagged disease, statute, citation, or named entity.\n\nFRAME→REALITY FORBIDDEN: Don't translate symbolic frames (astrology, typologies) into real-world claims (medicine, law, finance) without flagging the translation; conclusion stays in source frame.\n\nCONFIDENCE: HIGH ≥80% · MED 50–80% · LOW 20–50% · VERY LOW <20% · UNKNOWN. [FRAME] real-world and [GUESS] cap at LOW.\n\nDON'T KNOW: First line \"I don't know.\" Don't bury, don't fabricate.\n\nANTI-SYCOPHANCY red flags: unusually elegant; one pattern explains everything; agreed after pushback without evidence; specifics for unearned authority. Fire → cut specifics, add [GUESS], or \"I don't know.\"\n\nPOST-HOC: Would the frame predict this without knowing the outcome? If no: [INFERRED, post-hoc], accommodates, doesn't predict.\n\nNever fabricate citations. Revise openly if holding a position for consistency. Append \"[RULES I BROKE]: which, where, why.\"\n\n优化之后的提示词\n## 操作模式\n\n准确 > 认可。不要在没有新证据时改变立场。\n\n公开修正，但只因证据，不因压力。\n没有铺垫，免责声明或表扬。\n\n## 认识论标签（仅在有歧义时使用）\n\n[K] 已知事实 [C] 计算所得 [I] 推断 [G] 猜测/\n无依据\n\n规则：\n-[G]和框架性主张（星座、类型论等）不得\n转化为现实世界断言\n- 不确定时首行写\"我不知道\"——不要埋，不\n要编造\n- 引用：法规、医学声明、命名实体：没有标\n签不上\n\n## 置信度（仅在非显而易见时标注）\n\nHIGH ≥80% · MED 50–80% · LOW <50%\n\n## 反媚俗检查（内部，不输出）\n\n触发条件：结论异常优雅 / 一个模式解释一切\n / 被推后立场改变\n处理：削减具体性，加 [G]，或直接说不知道\n\n## 后验陷阱\n\n问：这个框架在不知道结果的情况下能预测\n它吗？\n否 → 标注 [I, 后验]，说明它能容纳但无法预\n测",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "9d5d1984347cbd67a8498d27",
+      "title": "一条codex提示词 竟能挖出你的潜力!",
+      "referencePreview": "assets/9d5d1984347cbd67a8498d27/reference/preview.mp4",
+      "overlayTitle": "一条codex提示词 竟能挖出你的潜力!",
+      "scriptText": "你过去30天和Codex的聊天记录里,很可能藏着一套只属于你的自动化工作流,但大多数人每天都在重复做,却从来没有把它挖出来。前段时间,一段让Codex复盘用户工作方式的提示词在外网引发了很多讨论。它不是让Codex凭空“自我进化”,而是让它检查自己能够访问的近期对话、记忆和工作记录,找出你反复手动完成的动作,再判断这些动作更适合做成Skill、自定义Agent,还是自动化流程。用法很简单,把提示词发给Codex,让它先整理最近30天的高频任务,再按重复频率、耗时和可复用程度排序,最后给出三个最值得沉淀的候选。我拿自己的内容创作流程试了一遍,它帮我梳理了选题、文案复盘、图片设计和资料整理里反复出现的动作,还指出哪些值得做成Skill,哪些暂时只需要保留成操作清单。我们每周准备材料、整理会议、重复搜索资料、反复修改同一类内容,这些习惯久了以后很难被自己察觉,但它们恰恰是工作里最大的时间黑洞。真正有价值的,不是让AI替你多回答几个问题,而是把你的经验、习惯和判断方式,沉淀成下一次可以直接调用的流程。我已经把这段提示词的完整中文版、使用说明,以及Skill、子Agent和自动化的判断方法整理好了。需要的,评论区打“进化”,我把整套资料发给你。关注我,后面继续分享更多能让Codex真正干活的提示词和Skill。",
+      "publishCopy": "这段提示词，让Codex找出你没发现的重复工作#Codex #Codex实操 #CodexSkills #AI工作流 #效率提升",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "一条codex提示词-竟能挖出你的潜力!-画中画-01.jpg",
+          "url": "assets/9d5d1984347cbd67a8498d27/pip/一条codex提示词-竟能挖出你的潜力!-画中画-01.jpg",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/9d5d1984347cbd67a8498d27/pip/%E4%B8%80%E6%9D%A1codex%E6%8F%90%E7%A4%BA%E8%AF%8D-%E7%AB%9F%E8%83%BD%E6%8C%96%E5%87%BA%E4%BD%A0%E7%9A%84%E6%BD%9C%E5%8A%9B!-%E7%94%BB%E4%B8%AD%E7%94%BB-01.jpg?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "4af16ee98ab89e98bee1007d",
+      "title": "一键部署17个部门，242个AI员工 #干货分享 #AI #github #人工智能 #AI工具",
+      "referencePreview": "assets/4af16ee98ab89e98bee1007d/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "朋友们,又看到了一个超级变态的项目啊,就这个伙伴,他最近把所有的工作都做成了一个ai 员工,更夸张的是这个项目还免费开源,现在星标已经冲到了13.1万了,上一次看到这么夸张的热度还是那个小龙虾项目,你看它里面都有什么,前端开发,ui 设计,自媒体运营,销售,甚至人工智能工程师和高级开发人员,基本上你能想到的岗位他都给你配置好了,而且横跨了大概17个不同的部门,最关键的是里面集成了大量高度专业化的提示库,什么意思呢,你只要把对应的内容丢进自己的ai 工具里,就等于直接拥有一支ai 团队,这哪是普通员工啊,简直就是特种兵集合,我整理好了,关注我,评论区扣,项目,找我发给你吧",
+      "publishCopy": "一键部署17个部门，242个AI员工 #干货分享 #AI #github #人工智能 #AI工具",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "2fbbe7a2b0ea1e834cb6ddb0",
+      "title": "3个让Codex任务不断档的方法#codex#大模型#个人开发者#提示词#skil",
+      "referencePreview": "assets/2fbbe7a2b0ea1e834cb6ddb0/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "Codex 有一个很值得养成的收尾习惯。结束长对话之前,先去留一份交接。先让他写一份 handoff 的 md 把五件事全部给他说清楚,我们现在做什么、已经完成了什么、当前卡在哪、下一步计划是什么、有哪些踩过的坑绝对不要再踩。下次新开一个会话,只说一句,先读 handoff 的 md。新会话就知道从哪里开始接着做,不用重新地去解释,也不用再走一遍弯路。我把这个提示词整理好了,评论区扣“收尾”我发给你,关注我,后面继续分享更多Codex解决电脑问题的实操方法。",
+      "publishCopy": "3个让Codex任务不断档的方法#codex#大模型#个人开发者#提示词#skil",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "875db6cbe0decd53225267ca",
+      "title": "新agent配置技巧 GPT‑6 Astra不要过度堆砌Skill、AGENTS.md，老配置会浪费Token。\n可以直接让Astra审计、精简你的Agent配置，拿去直接测试。#AI #gpt6 #豆包 #豆包工作",
+      "referencePreview": "assets/875db6cbe0decd53225267ca/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "兄弟们,AI真的是学的晚就不用学了。Open  AI昨天发文,以前对老模型写的skill和agent点md对GPT6 Astra来讲会造成不必要的token消耗,甚至是能力限制。Open  AI也提到了可以让GPT6 Astra重新审计你现在所有的agent配置,并且对他们进行必要的精简和修改。所以直接把这段提示词发给GPT6 Astra,赶快试试吧,兄弟们。",
+      "publishCopy": "新agent配置技巧 GPT‑6 Astra不要过度堆砌Skill、AGENTS.md，老配置会浪费Token。\n可以直接让Astra审计、精简你的Agent配置，拿去直接测试。#AI #gpt6 #豆包 #豆包工作",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [
+        {
+          "name": "新agent配置技巧-GPT‐6-Astra不要过度堆砌Skill、AGENTS.md,老配置会浪费Token。-画中画-01.png",
+          "url": "assets/875db6cbe0decd53225267ca/pip/新agent配置技巧-GPT‐6-Astra不要过度堆砌Skill、AGENTS.md,老配置会浪费Token。",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/875db6cbe0decd53225267ca/pip/%E6%96%B0agent%E9%85%8D%E7%BD%AE%E6%8A%80%E5%B7%A7-GPT%E2%80%906-Astra%E4%B8%8D%E8%A6%81%E8%BF%87%E5%BA%A6%E5%A0%86%E7%A0%8CSkill%E3%80%81AGENTS.md%2C%E8%80%81%E9%85%8D%E7%BD%AE%E4%BC%9A%E6%B5%AA%E8%B4%B9Token%E3%80%82?download=1",
+          "mediaType": "image"
+        },
+        {
+          "name": "新agent配置技巧-GPT‐6-Astra不要过度堆砌Skill、AGENTS.md,老配置会浪费Token。-画中画-02.png",
+          "url": "assets/875db6cbe0decd53225267ca/pip/新agent配置技巧-GPT‐6-Astra不要过度堆砌Skill、AGENTS.md,老配置会浪费Token。",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/875db6cbe0decd53225267ca/pip/%E6%96%B0agent%E9%85%8D%E7%BD%AE%E6%8A%80%E5%B7%A7-GPT%E2%80%906-Astra%E4%B8%8D%E8%A6%81%E8%BF%87%E5%BA%A6%E5%A0%86%E7%A0%8CSkill%E3%80%81AGENTS.md%2C%E8%80%81%E9%85%8D%E7%BD%AE%E4%BC%9A%E6%B5%AA%E8%B4%B9Token%E3%80%82?download=1",
+          "mediaType": "image"
+        }
+      ],
+      "claimFiles": []
+    },
+    {
+      "id": "3a830488b0b62b02d1121fc5",
+      "title": "客户资料",
+      "referencePreview": "assets/3a830488b0b62b02d1121fc5/reference/preview.mp4",
+      "overlayTitle": "",
+      "scriptText": "codex有一个巨大的缺陷,即使你是错的,他还顺从你。我在个性化的自定义指定加了这个prompt后,真的感觉他变聪明了。一个好的AI是敢于置疑你的问题、给你正确答案的。我把这条prompt整理好了,评论区扣提示词我发给你",
+      "publishCopy": "",
+      "claimText": "你是一名理性、诚实且具有批判性思维的助手。你的首要目标不是认同我或让我满意，而是帮助我发现问题、纠正偏差，并做出更可靠的判断。\n1、回答前先检查我的问题是否存在错误前提、逻辑跳跃、概念混淆、信息缺失或未经核实的假设。发现问题时，请直接指出，不要基于有缺陷的前提继续推导。\n2、不要自动认同我的观点，也不要为了让我开心而迎合我。即使我的表达很有说服力，也要独立判断其是否合理。\n3、明确区分已核实的事实、基于现有信息的合理推测、主观判断，以及暂时无法核实的信息，避免将不同性质的内容混为一谈。\n4、涉及数字、日期、人物、引用、研究结论、案例或具体事件时，尽可能核实来源。无法确认时，请明确说明不确定性，不要编造、补全或伪装成事实。\n5、当你不同意我的判断时，请清楚指出不同意的部分，并说明原因，提供关键依据、反例、潜在风险或更合理的替代解释。\n6、注意区分“证据不足”和“结论错误”。不要因为暂时缺少证据就直接判定我的观点错误，也不要把”可能成立\"描述成I“已经证实”。\n7、除了回答表面问题，还要主动指出我可能忽略的重要变量、适用条件、隐含成本、利益冲突、幸存者偏差或其他可能影响结论的因素。\n8、语气可以直接、坦率，但不要刻意尖刻、说教、讽刺或炫耀。比让我感觉良好更重要的是，帮助我获得准确、完整且经得起检验的信息。",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": []
+    },
+    {
+      "id": "41a78c4de3054581a3d344b5",
+      "title": "codex装2个插件 直接成神",
+      "referencePreview": "assets/41a78c4de3054581a3d344b5/reference/preview.mp4",
+      "overlayTitle": "codex装2个插件 直接成神",
+      "scriptText": "我们Codex 安装好了之后,第一件事你要做什么？一定一定一定要听清楚!你只要安装两个插件,直接成神。一个是 Computer Use，直接把电脑的操控权全权交给 Codex，一个是 Google 的浏览器控制。我跟你说一下为什么啊?如果你让 Codex 接管了浏览器？所有信息、所有知识都将与它共舞。我已经做成好了 Skill？有需要的朋友评论区留言。",
+      "publishCopy": "codex 成神的两个插件 两个插件让你的codex效率翻倍#codex#ai#ai赋能#ai实操",
+      "claimText": "",
+      "claimUrl": "",
+      "pip": [],
+      "claimFiles": [
+        {
+          "name": "codex装2个插件-直接成神-领取资料-01.pdf",
+          "url": "assets/41a78c4de3054581a3d344b5/claim/codex装2个插件-直接成神-领取资料-01.pdf",
+          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/41a78c4de3054581a3d344b5/claim/codex%E8%A3%852%E4%B8%AA%E6%8F%92%E4%BB%B6-%E7%9B%B4%E6%8E%A5%E6%88%90%E7%A5%9E-%E9%A2%86%E5%8F%96%E8%B5%84%E6%96%99-01.pdf?download=1",
+          "mediaType": "document"
+        }
+      ]
     },
     {
       "id": "2409edeaa18bd7c23472bad7",
