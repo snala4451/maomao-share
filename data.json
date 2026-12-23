@@ -28,7 +28,7 @@
     {
       "id": "1a805fddbcbc0a345f05f2d5",
       "title": "Codex提示词优化器 从模糊想法到可执行指令",
-      "referencePreview": "assets/1a805fddbcbc0a345f05f2d5/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Codex提示词优化器 从模糊想法到可执行指令",
       "scriptText": "同样用Codex，为什么别人能做网页、做工具，你却还在反复说“不是这个意思”？先把你的提示词放进这个工具，让AI帮你把需求写清楚，再交给Codex去做。这是一个帮你优化提示词的开源工具，叫Prompt Optimizer。只需要在这里输入你的想法，它就能帮你梳理目标、补充要求，生成一版更清楚的提示词。你还可以用同一个模型，对比优化前后的回答，看看改完以后有没有更符合你的需求。文生图、图生图也支持，还有网页版、桌面版和浏览器插件，并且可以接入DeepSeek、OpenAI、Gemini等多种模型，使用前配置好对应的模型接口就行。你把自己写过最不满意的一句提示词拿出来，用这个工具改一版，再交给Codex跑一遍，看看结果差在哪。评论区留个「提示词」，我把工具地址发你，你拿自己的需求试。",
       "publishCopy": "Codex任务执行前，先用这个优化需求表达 #Codex #提示词工程 #PromptOptimizer #AI工具 #开源项目",
@@ -102,7 +102,7 @@
     {
       "id": "89b60282af5c1ecc0453511e",
       "title": "Gemini反重力先调好这6处",
-      "referencePreview": "assets/89b60282af5c1ecc0453511e/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Gemini反重力先调好这6处",
       "scriptText": "谷歌这俩新模型，现在真能跟Opus五点五掰手腕了。可当你装上反重力，第一反应大概率是：这什么东西？先别急着骂，跟我把这六个地方调好，上手会顺很多。第一步，汉化加额度监控。如果你现在看到的还是英文界面，可以把配套提示词发给它，让它先检查软件版本，再安装适配的社区汉化和额度监控工具。装好以后，界面更容易看懂，剩余额度、重置时间这些信息，也方便随时查看。第二步，改界面布局。如果你打开以后找不到终端和代码审查，去设置里的通用选项，找到界面布局，切换成软件工程。终端、文件和修改记录这些开发工具，就能更方便地看到了。下面四步，还有全局规则和搬家指令，记得先收藏。第三步，调自动执行权限。想减少干两步就弹窗，可以先看看权限设置里的 Auto 模式。普通的文件修改和安全命令可以自动处理，需要你判断的高风险操作，再停下来确认。Turbo 极速模式放开的权限更大，适合在隔离的测试环境里用，别指望后面加几句规则，就能兜住所有操作。第四步，大小模型混搭。这是反重力很值得试的一个功能。在支持的账号和套餐里，打开模型设置，找到 Orchestrator 编排设置，就能分别选择负责规划和执行的模型。复杂需求怎么拆、方案怎么定、结果怎么检查，交给能力更强的模型。查文件、改代码、跑测试，交给速度更快的执行模型。具体能选哪些，就看你账号里的模型列表，里面有 Claude 的话，也可以一起搭配。第五步，设置全局规则。想让它按你的习惯干活，就把要求提前写清楚。比如全程用中文交流和汇报，复杂修改先给方案，遵守项目现有规范，做完运行必要的检查，删除数据、覆盖重要文件这些操作先确认。写好以后，再结合软件里的权限设置一起用。第六步，一键搬家。以前在 Claude Code 或 Codex 里配好的 MCP、技能和规则，也可以让反重力帮你导入。新开一个对话，告诉它，检查我电脑上原来的配置，把适配的内容迁移过来，整理成一个我自己的插件。迁移完成，再让它检查哪些已经能用，哪些还需要登录、授权或者调整。这样，你以前积累的工作习惯，就能接着用起来。这六步调完，再拿一个真实项目跑一遍，从改功能到测试验收，看看它适不适合当你的主力工具。视频里提到的提示词、规则模板和搬家指令，需要的评论区留个「反重力」，我发你。",
       "publishCopy": "谷歌Antigravity反重力，装完先别急着用，先做这6步操作！#Gemini #谷歌反重力 #AI学习 #AI工具 #ai工具测评",
@@ -343,7 +343,7 @@
     {
       "id": "de66b1e02196fa25f742d9a5",
       "title": "别只让AI多写，让它把任务做深",
-      "referencePreview": "assets/de66b1e02196fa25f742d9a5/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "别只让AI多写，让它把任务做深",
       "scriptText": "你有没有发现，让AI“深入思考”，它经常只是把答案写得更长？Claude的技术主管，分享了一条提示词，他的思路不是让AI写得更多，而是逼他把任务做得更深，复制这段直接发给AI。发过去之后，AI会先帮你找出任务遗漏的关键步骤、需要补充的资料和验证方法，再把你原来那句模糊的要求，改成一条更具体、可以继续执行的指令。想要这段提示词的完整可复制版，评论区打“指令”，我发给你。",
       "publishCopy": "分享一段Claude的技术主管ai指令，让AI进行深度思考 #Claude #人工智能 #AI#deepseek指令",
@@ -448,7 +448,7 @@
     {
       "id": "ff1ba824d030157399bf3664",
       "title": "Codex越用越笨很多人忽略了这一点",
-      "referencePreview": "assets/ff1ba824d030157399bf3664/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Codex越用越笨很多人忽略了这一点",
       "scriptText": "Codex越聊越笨，不一定是模型不行。最近看到一个长期使用者的复盘，他每天高强度用Codex和Claude Code，最后发现一个问题：真正拖垮效果的，可能不是模型能力，而是上下文污染。什么意思？你让Codex跑一个项目，前面分析过需求，中间改过文件，后面又排查报错，再后来你临时改方向。这些旧信息、旧判断、旧报错、旧方案，全都堆在同一个对话里。时间一长，它就容易开始混。明明你已经换目标了，它还在按前面的思路回答。明明这个错误已经解决了，它还在围绕旧报错打转。明明你只是想改一个小功能，它却开始把整个项目重新设计一遍。所以长时间用Codex，最重要的不是一直聊下去，而是学会在关键节点清理上下文。我建议你这么做：一个阶段结束，就让Codex写一份交接说明。写清楚现在做什么，已经完成什么，改了哪些文件，当前卡在哪里，下一步要做什么，哪些坑不要再踩。然后新开一个会话，只丢这份交接说明。这样新会话拿到的是干净上下文，不会被前面的废信息带偏。尤其是部署项目、改代码、排查bug、做复杂工作流的时候，这个习惯非常重要。Codex不是不能长时间工作，而是你不能让它一直背着一堆旧上下文往前跑。我整理了一份《Codex肠任务上下文清理模板》。评论区打：清理，我发你。关注我，后面继续分享更多让Codex少返工、少跑偏的实操方法。",
       "publishCopy": "长时间用Codex，一定要学会清理上下文#Codex #AI工具 #AI编程 #提示词 #效率工具",
@@ -460,7 +460,7 @@
     {
       "id": "a6764dcd3775351781556f7b",
       "title": "让codex直接操作 Photoshop！太牛了",
-      "referencePreview": "assets/a6764dcd3775351781556f7b/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "让codex直接操作 Photoshop！太牛了",
       "scriptText": "别再把图片上传给Codex了：让它直接操作Photoshop，效果完全不一样。很多人现在用AI修图，还是把图片丢给模型，然后等它重新生成一张。但这样最大的问题是，图片很容易变味。脸会变，颜色会变，细节也会被重画。真正更稳的方式，是让Codex直接去操作Photoshop。什么意思？不是让Codex凭空生成图片，而是让它像一个修图助理一样，打开Photoshop，调用里面的工具，一步一步完成修图。比如调色、去瑕疵、改背景、处理图层、导出成片，这些原本要你手动点半天的操作，都可以让Codex帮你执行。它的优势在于，原图还在，图层还在，参数也能控制，所以更适合做无损修图和精细调色。这其实代表一个很重要的变化：AI不再只是给你生成结果，而是开始帮你操作专业软件。以后会用AI的人，不是只会把图上传给模型的人，而是会让AI接管工具流程的人。我整理了一份Codex操作Photoshop的实操提示词。评论区打：修图，我发你。照着写，Codex就能变成你的AI修图助理。",
       "publishCopy": "别再把图片发给 Codex 了，让它直接操作 Photoshop#Codex #Photoshop #AI修图 #AI工具 #AI工作流",
@@ -689,14 +689,7 @@
       "publishCopy": "怎么样能让codex能力翻倍#Codex#GPT#ai#ai教程#skill",
       "claimText": "",
       "claimUrl": "",
-      "pip": [
-        {
-          "name": "怎么样能让codex能力翻倍-画中画-01.mp4",
-          "url": "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/pip/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        }
-      ],
+      "pip": [],
       "claimFiles": [
         {
           "name": "怎么样能让codex能力翻倍-领取资料-01.pdf",
@@ -772,12 +765,6 @@
       "claimText": "",
       "claimUrl": "",
       "pip": [
-        {
-          "name": "Skill越装越多,Codex反而越乱-画中画-01.mp4",
-          "url": "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/85614f5e077fbbb3e66335b5/pip/Skill%E8%B6%8A%E8%A3%85%E8%B6%8A%E5%A4%9A%2CCodex%E5%8F%8D%E8%80%8C%E8%B6%8A%E4%B9%B1-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
         {
           "name": "Skill越装越多,Codex反而越乱-画中画-02.mp4",
           "url": "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-02.mp4",
@@ -997,12 +984,6 @@
       "claimUrl": "",
       "pip": [
         {
-          "name": "Codex越用越慢先清理这些指令-画中画-01.mp4",
-          "url": "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6769b535a092c18345befc68/pip/Codex%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%85%A2%E5%85%88%E6%B8%85%E7%90%86%E8%BF%99%E4%BA%9B%E6%8C%87%E4%BB%A4-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "Codex越用越慢先清理这些指令-画中画-02.png",
           "url": "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-02.png",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6769b535a092c18345befc68/pip/Codex%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%85%A2%E5%85%88%E6%B8%85%E7%90%86%E8%BF%99%E4%BA%9B%E6%8C%87%E4%BB%A4-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
@@ -1044,12 +1025,6 @@
           "name": "Codex最值得装的10个Skill-画中画-03.mp4",
           "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-03.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
-          "name": "Codex最值得装的10个Skill-画中画-04.mp4",
-          "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
           "mediaType": "video"
         },
         {
@@ -1135,12 +1110,6 @@
       "claimUrl": "",
       "pip": [
         {
-          "name": "别再让员工各玩各的Codex-画中画-01.mp4",
-          "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "别再让员工各玩各的Codex-画中画-02.mp4",
           "url": "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-02.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/20f1e2587662b48f62ba2eb7/pip/%E5%88%AB%E5%86%8D%E8%AE%A9%E5%91%98%E5%B7%A5%E5%90%84%E7%8E%A9%E5%90%84%E7%9A%84Codex-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
@@ -1163,5 +1132,16 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/1a805fddbcbc0a345f05f2d5/reference/preview.mp4（GitHub 未接受）",
+    "assets/89b60282af5c1ecc0453511e/reference/preview.mp4（GitHub 未接受）",
+    "assets/de66b1e02196fa25f742d9a5/reference/preview.mp4（GitHub 未接受）",
+    "assets/ff1ba824d030157399bf3664/reference/preview.mp4（GitHub 未接受）",
+    "assets/a6764dcd3775351781556f7b/reference/preview.mp4（GitHub 未接受）",
+    "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4（GitHub 未接受）",
+    "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-01.mp4（GitHub 未接受）",
+    "assets/6769b535a092c18345befc68/pip/Codex越用越慢先清理这些指令-画中画-01.mp4（GitHub 未接受）",
+    "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4（GitHub 未接受）",
+    "assets/20f1e2587662b48f62ba2eb7/pip/别再让员工各玩各的Codex-画中画-01.mp4（GitHub 未接受）"
+  ]
 }
