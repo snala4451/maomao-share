@@ -1059,12 +1059,6 @@
           "mediaType": "video"
         },
         {
-          "name": "Codex最值得装的10个Skill-画中画-04.mp4",
-          "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "Codex最值得装的10个Skill-画中画-05.mp4",
           "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-05.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
@@ -1175,5 +1169,7 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4（GitHub 未接受）"
+  ]
 }
