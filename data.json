@@ -16,7 +16,7 @@
     {
       "id": "a0e5a8ccfde09e79c2664773",
       "title": "OpenAI 工程师亲自教 用 GPT-6.3 做宣传片",
-      "referencePreview": "assets/a0e5a8ccfde09e79c2664773/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "OpenAI 工程师亲自教 用 GPT-6.3 做宣传片",
       "scriptText": "同样是用GPT-6.3做宣传片，为什么OpenAI工程师做出近两千万播放的作品，有些人自己做却像抽盲盒？差别可能不在模型，而在你怎么指挥它。我把工程师公开的方法压成五步，再用校门口的糖葫芦举例。第一，先给真实卖点，别只说“做成发布会风格”。告诉它顾客在意什么：山楂新不新鲜、糖好不好、能不能做无糖，再让它想创意。信息给得太少，AI就容易瞎编，连七颗山楂都能说成“七核架构”。第二，风格不好描述，就直接给它看参考片，让它学习镜头和节奏。第三，开启持续模式，把任务、期限和验收标准说清楚，让它自己拆解并持续修改。第四，画面不够真实，先让它生成参考图，再按图调整光线和细节。第五，成片后让它带着声音从头检查，发现问题就继续修改。记住，宣传片不是一句提示词就能搞定，连OpenAI工程师也要反复打磨。想把这五步用到自己的产品上？评论区留言“宣传片”，我把Codex提示词模板发你，替换成你的产品卖点就能开始做。",
       "publishCopy": "OpenAI工程师亲自教：用GPT-6.3做爆款宣传片。学会了各行各业都能出大片#大白话讲ai #chatgpt #ai工具 #ai教程 #持续模式",
@@ -134,12 +134,6 @@
           "mediaType": "video"
         },
         {
-          "name": "Gemini反重力先调好这6处-画中画-03.mp4",
-          "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-03.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-03.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "Gemini反重力先调好这6处-画中画-04.mp4",
           "url": "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-04.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/89b60282af5c1ecc0453511e/pip/Gemini%E5%8F%8D%E9%87%8D%E5%8A%9B%E5%85%88%E8%B0%83%E5%A5%BD%E8%BF%996%E5%A4%84-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
@@ -190,12 +184,6 @@
       "claimUrl": "",
       "pip": [
         {
-          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-01.png",
-          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-01.png",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
-          "mediaType": "image"
-        },
-        {
           "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-02.png",
           "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-02.png",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
@@ -211,12 +199,6 @@
           "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-04.png",
           "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-04.png",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-04.png?download=1",
-          "mediaType": "image"
-        },
-        {
-          "name": "codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-05.png",
-          "url": "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-05.png",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/fbabe54e151c54220cbb6cd5/pip/codex6.2%E9%85%8D%E5%A5%97%E7%9A%844%E6%9D%A1%E5%AE%98%E6%96%B9%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%86%99%E8%BF%9B%E9%85%8D%E7%BD%AE%E4%B8%80%E5%8A%B3%E6%B0%B8%E9%80%B8-%E7%94%BB%E4%B8%AD%E7%94%BB-05.png?download=1",
           "mediaType": "image"
         },
         {
@@ -262,7 +244,7 @@
     {
       "id": "98d51eb51b739f0cc0259179",
       "title": "别研国产大模型 装上codex打开新世界大门",
-      "referencePreview": "assets/98d51eb51b739f0cc0259179/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "别研国产大模型 装上codex打开新世界大门",
       "scriptText": "现在想用AI的，我给你指条明路，不要再去研究什么Kimi千问豆包DeepSeek，国内这些大模型你都不要用。你就给我想尽一切办法去装上一个codex，装好之后你就会发现你打开了一个新世界的大门，你根本就不需要去学任何模型，任何提示词，任何复杂的AI技术，这些都过时了。你也不需要去学一大堆的AI软件编程SOP，你只要告诉codex你要做什么，它就会自动帮你调用各种软件，帮你完成你想要的结果。我们现在有一个codex 的交流群，感兴趣的可以在评论区扣一个 codex 我拉你",
       "publishCopy": "codex 确实强#codex#workbuddy #ai入门#ai使用技巧",
@@ -274,7 +256,7 @@
     {
       "id": "087f4bfa4a0585f24514ca00",
       "title": "一段提示词 Codex自动进化",
-      "referencePreview": "assets/087f4bfa4a0585f24514ca00/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "一段提示词 Codex自动进化",
       "scriptText": "这条AI提示词在网上传疯了，只用一段提示词就能让Codex自我进化，不到12小时阅读量百万，OpenAI联合创始人Greg直接表了态认可，而且不用担心，这段prompt每个人都能免费使用，操作简单，你只需把这段话发给Codex，它会整理你最近30天的绘画记录记忆库和行为习惯，识别出你反复手动做的事，自动帮你创建技能或自动化流程，真的太好了，我亲自试了一下，工作内容整理得特别详细，建议我也很满意，还帮我优化了图片设计、软件开发和金融交易流程。这就是AI帮你发现隐性工作流，让生活和工作更高效。我把提示词整理好了，评论留，提示词，我发给你，在你需要的时候打开codex ，把这段话发给他试试吧",
       "publishCopy": "别再手搓了！Codex会自己创建智能体 #Codex #OpenAI #AI智能体 #Agent #自动化流程",
@@ -285,12 +267,6 @@
           "name": "一段提示词-Codex自动进化-画中画-01.jpg",
           "url": "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-01.jpg",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/pip/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E7%94%BB%E4%B8%AD%E7%94%BB-01.jpg?download=1",
-          "mediaType": "image"
-        },
-        {
-          "name": "一段提示词-Codex自动进化-画中画-02.png",
-          "url": "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-02.png",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/087f4bfa4a0585f24514ca00/pip/%E4%B8%80%E6%AE%B5%E6%8F%90%E7%A4%BA%E8%AF%8D-Codex%E8%87%AA%E5%8A%A8%E8%BF%9B%E5%8C%96-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
           "mediaType": "image"
         },
         {
@@ -520,7 +496,7 @@
     {
       "id": "01c40fc1604eacfd20d985ab",
       "title": "Codex的神奇玩法 很多人没发现",
-      "referencePreview": "assets/01c40fc1604eacfd20d985ab/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Codex的神奇玩法 很多人没发现",
       "scriptText": "Codex 有一个很容易被忽略的神奇玩法，想让 Codex 变强，不一定非要自己一个个找插件，你可以直接让 Codex 自己去看 OpenAI Plugins。现在里面已经有一百多个插件，覆盖做应用、接 Figma、用 Notion、部署 Vercel、处理项目文件、自动化开发流程等等。你可以直接输入这句话，查看 OpenAI Plugins 我的仓库以及我的工作方式，先判断我应该安装和配置哪些插件，列出推荐清单和理由，等我确认后再帮我完成设置。这样 Codex 会根据你的仓库和工作方式，自己判断哪些插件适合你，哪些插件能提升项目效率。这就是让 Codex 自己给自己装外挂。我已经把这段可以直接复制的插件筛选提示词，以及常用插件的适用场景整理好了。需要的，评论区打“插件”，我把完整资料发给你。",
       "publishCopy": "Codex的神级玩法，很多人还没发现 #AI #Codex #AI智能体 #AI超级个体",
@@ -701,14 +677,7 @@
       "publishCopy": "怎么样能让codex能力翻倍#Codex#GPT#ai#ai教程#skill",
       "claimText": "",
       "claimUrl": "",
-      "pip": [
-        {
-          "name": "怎么样能让codex能力翻倍-画中画-01.mp4",
-          "url": "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/pip/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        }
-      ],
+      "pip": [],
       "claimFiles": [
         {
           "name": "怎么样能让codex能力翻倍-领取资料-01.pdf",
@@ -721,7 +690,7 @@
     {
       "id": "d010734edf57e993ee4c63e4",
       "title": "标题：codex直接接管手机全自动操作",
-      "referencePreview": "assets/d010734edf57e993ee4c63e4/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "标题：codex直接接管手机全自动操作",
       "scriptText": "标题：codex直接接管手机全自动操作\n话题：#Codex #AI智能体 #开源项目 #手机自动化\n口播文案：\nCodex 居然还能帮你操作手机？在GitHub上这个项目叫 Phone Harness，视频里展示的，就是把真实手机接入 AI 智能体。看屏幕、点按钮、输入文字，都能交给它。什么意思？以前你得自己找入口、一步步点，现在配置好以后，你说出任务，AI 就能根据屏幕内容，找到按钮继续操作。相当于给 AI 装上了一双操作手机的手。想了解这个项目，评论区打“手机”，下一条拆解它怎么用。",
       "publishCopy": "话题：#Codex #AI智能体 #开源项目 #手机自动化",
@@ -1059,12 +1028,6 @@
           "mediaType": "video"
         },
         {
-          "name": "Codex最值得装的10个Skill-画中画-04.mp4",
-          "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-04.mp4?download=1",
-          "mediaType": "video"
-        },
-        {
           "name": "Codex最值得装的10个Skill-画中画-05.mp4",
           "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-05.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-05.mp4?download=1",
@@ -1175,5 +1138,17 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/a0e5a8ccfde09e79c2664773/reference/preview.mp4（GitHub 未接受）",
+    "assets/89b60282af5c1ecc0453511e/pip/Gemini反重力先调好这6处-画中画-03.mp4（GitHub 未接受）",
+    "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-01.png（GitHub 未接受）",
+    "assets/fbabe54e151c54220cbb6cd5/pip/codex6.2配套的4条官方提示词-写进配置一劳永逸-画中画-05.png（GitHub 未接受）",
+    "assets/98d51eb51b739f0cc0259179/reference/preview.mp4（GitHub 未接受）",
+    "assets/087f4bfa4a0585f24514ca00/reference/preview.mp4（GitHub 未接受）",
+    "assets/087f4bfa4a0585f24514ca00/pip/一段提示词-Codex自动进化-画中画-02.png（GitHub 未接受）",
+    "assets/01c40fc1604eacfd20d985ab/reference/preview.mp4（GitHub 未接受）",
+    "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4（GitHub 未接受）",
+    "assets/d010734edf57e993ee4c63e4/reference/preview.mp4（GitHub 未接受）",
+    "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-04.mp4（GitHub 未接受）"
+  ]
 }
