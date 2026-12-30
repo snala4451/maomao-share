@@ -182,7 +182,7 @@
     {
       "id": "fbabe54e151c54220cbb6cd5",
       "title": "codex6.2配套的4条官方提示词 写进配置一劳永逸",
-      "referencePreview": "assets/fbabe54e151c54220cbb6cd5/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "codex6.2配套的4条官方提示词 写进配置一劳永逸",
       "scriptText": "用 Codex 干活，有时候你打得最多的两个字，就是「继续」。你让它把功能做完，它改完代码问你：「要不要跑测试？」你说继续。测出个问题，它又回来问：「要不要接着修？」GPT-6.2 到底好不好用？我更关心的是，活交给它以后，我能不能去忙别的？这四条指令，你可以直接写进 Codex。第一条，说人话。结论放第一句，能用一句话讲清楚的事，别铺垫三段。该用专业词就用，但别把一句简单的话写成工作汇报。第二条，交结果的时候，把话说完整。就当我是第一次看这件事，直接告诉我你改了什么、怎么验证的、还有什么没解决。别让我翻回去找你前面说过什么。第三条，长任务别干到一半就停。目标已经说清楚了，权限也给了，那就改完去测，测出问题接着修。等结果验过了，再回来跟我交代。第四条，小细节没说清，可以先做个合理假设。比如导出文件叫什么，你先用个好认的名字，交结果时告诉我就行。但如果是要导出哪些客户数据，这种会影响结果的事，先问清楚。就这四条，平时都想这么用，就放进全局的 AGENTS.md 文件。只想给某个项目用，就写在项目指令里。枯燥的活交给 AI，手上的时间留给自己。想要这四条能直接复制的版本，评论区扣「提示词」，我发你",
       "publishCopy": "6.2 配套的 4 条官方提示词，写进配置一劳永逸。#GPT6 #OpenAI #提示词 #Prompt #AI工具 #人工智能 #效率神器 #GTA6#codex",
@@ -380,19 +380,13 @@
     {
       "id": "45b08ed33061da3f01b836a4",
       "title": "Codex新功能！电脑历史一键参考",
-      "referencePreview": "assets/45b08ed33061da3f01b836a4/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "Codex新功能！电脑历史一键参考",
       "scriptText": "很多人每天都在用Codex，却忽略了一个特别适合沉淀工作流的功能，叫Computer History。当你把这个功能开启之后，Codex 可以参考你电脑上的工作历史，把你最近在APP和网页里的操作，甚至是你喜欢用的什么快捷键都给记下来了。所以它有一个非常实用的新玩法，就是你每天在下班之前定期的总结你的电脑操作，并将反复出现的工作流沉淀成 Skill。这里的提示词我整理好了，评论区打111自取。它比 Computer Use 更恐怖的地方就是，它能记住你手上的操作、鼠标点击习惯、快捷键等等。但是这个是需要手动去开启的，并且可以查看、暂停和删除历史。所以我觉得，如果你经常用 Codex 去做项目，去辅助你的工作，那这个功能将大大提高你的工作效率。但如果你电脑里有很多隐私内容，那我觉得还是先别急着开。关注我，把每天重复的工作变成可复用的流程",
       "publishCopy": "Codex 新功能 一招让你提高工作效率 #抖音创作者大会 #computerhistory #codex #AI编程 #AI工作流",
       "claimText": "请定期总结我电脑上的近期操作记录。\n\n任务目标：\n基于 Computer History 中可用的本地活动记录，总结我在指定时间窗口内的主要电脑操作、工作上下文、任务进展和可执行后续事项。\n\n时间范围：\n总结本次运行前的最近 {时间范围}，例如最近 1 小时 / 最近 6 小时 / 今天 09:00 到现在。\n\n数据使用要求：\n1. 先检查 Computer History 当前状态和可用记录时间范围。\n2. 只使用 Computer History 中实际记录到的证据，不要编造未观察到的活动。\n3. 如果记录缺失、暂停、停止或时间范围不完整，请在报告开头明确说明。\n4. 对网页、应用、文件、窗口标题、选中文本等信息进行归纳，而不是逐条流水账复述。\n5. 不要泄露敏感内容的完整原文，例如密码、验证码、私密聊天、银行卡、身份证、API Key、医疗或法律隐私信息。如发现疑似敏感内容，只做脱敏概括。\n\n输出格式：\n请使用以下结构输出：\n\n# 电脑操作总结\n\n## 1. 总体概览\n用 3-5 句话总结这段时间主要在做什么、工作重心是什么、是否存在明显的上下文切换。\n\n## 2. 时间线\n按时间顺序列出关键活动，每条包含：\n- 时间段\n- 应用或网站\n- 操作概括\n- 可能对应的任务或目的\n\n## 3. 主要任务\n归纳出 1-5 个主要任务。每个任务包含：\n- 任务名称\n- 相关应用 / 网站 / 文件\n- 已完成的动作\n- 当前进展判断\n- 仍未完成或可能需要继续的事项\n\n## 4. 注意事项\n列出可能值得我注意的内容，例如：\n- 长时间停留但没有明显产出的任务\n- 频繁切换导致的上下文碎片\n- 可能遗漏的后续动作\n- 需要回到某个网页、文档或代码位置继续处理的事项\n\n## 5. 下一步建议\n给出具体、可执行的下一步建议，不要泛泛而谈。每条建议尽量包含动作对象和原因。\n\n质量要求：\n- 语言简洁、客观、像工作日志，不要写成情绪化评价。\n- 区分“观察到的事实”和“基于事实的推断”。\n- 如果无法判断目的，请明确写“无法从记录判断”。\n- 不要输出无关的系统事件、后台噪音或重复窗口切换，除非它们影响工作判断",
       "claimUrl": "",
       "pip": [
-        {
-          "name": "Codex新功能!电脑历史一键参考-画中画-01.mp4",
-          "url": "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/45b08ed33061da3f01b836a4/pip/Codex%E6%96%B0%E5%8A%9F%E8%83%BD!%E7%94%B5%E8%84%91%E5%8E%86%E5%8F%B2%E4%B8%80%E9%94%AE%E5%8F%82%E8%80%83-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        },
         {
           "name": "Codex新功能!电脑历史一键参考-画中画-02.mp4",
           "url": "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-02.mp4",
@@ -701,14 +695,7 @@
       "publishCopy": "怎么样能让codex能力翻倍#Codex#GPT#ai#ai教程#skill",
       "claimText": "",
       "claimUrl": "",
-      "pip": [
-        {
-          "name": "怎么样能让codex能力翻倍-画中画-01.mp4",
-          "url": "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/6551b8588a9121f616bd6c34/pip/%E6%80%8E%E4%B9%88%E6%A0%B7%E8%83%BD%E8%AE%A9codex%E8%83%BD%E5%8A%9B%E7%BF%BB%E5%80%8D-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
-          "mediaType": "video"
-        }
-      ],
+      "pip": [],
       "claimFiles": [
         {
           "name": "怎么样能让codex能力翻倍-领取资料-01.pdf",
@@ -789,12 +776,6 @@
           "url": "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-01.mp4",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/85614f5e077fbbb3e66335b5/pip/Skill%E8%B6%8A%E8%A3%85%E8%B6%8A%E5%A4%9A%2CCodex%E5%8F%8D%E8%80%8C%E8%B6%8A%E4%B9%B1-%E7%94%BB%E4%B8%AD%E7%94%BB-01.mp4?download=1",
           "mediaType": "video"
-        },
-        {
-          "name": "Skill越装越多,Codex反而越乱-画中画-02.mp4",
-          "url": "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-02.mp4",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/85614f5e077fbbb3e66335b5/pip/Skill%E8%B6%8A%E8%A3%85%E8%B6%8A%E5%A4%9A%2CCodex%E5%8F%8D%E8%80%8C%E8%B6%8A%E4%B9%B1-%E7%94%BB%E4%B8%AD%E7%94%BB-02.mp4?download=1",
-          "mediaType": "video"
         }
       ],
       "claimFiles": [
@@ -816,14 +797,7 @@
       "claimText": "",
       "claimUrl": "",
       "pip": [],
-      "claimFiles": [
-        {
-          "name": "Codex5.6多Agent配置教程,Mac和Windows都能用#Codex-#Codex实操-#Codex教-领取资料-01.pdf",
-          "url": "assets/8090b5f36ec2421ec56a3fcd/claim/Codex5.6多Agent配置教程,Mac和Windows都能用#Codex-#Codex实操-#Codex教",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/8090b5f36ec2421ec56a3fcd/claim/Codex5.6%E5%A4%9AAgent%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B%2CMac%E5%92%8CWindows%E9%83%BD%E8%83%BD%E7%94%A8%23Codex-%23Codex%E5%AE%9E%E6%93%8D-%23Codex%E6%95%99?download=1",
-          "mediaType": "document"
-        }
-      ]
+      "claimFiles": []
     },
     {
       "id": "4e30bbd600dc05f724ee119c",
@@ -839,12 +813,6 @@
           "name": "两步搞定安装Codex一键安装汉化包-画中画-01.png",
           "url": "assets/4e30bbd600dc05f724ee119c/pip/两步搞定安装Codex一键安装汉化包-画中画-01.png",
           "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/4e30bbd600dc05f724ee119c/pip/%E4%B8%A4%E6%AD%A5%E6%90%9E%E5%AE%9A%E5%AE%89%E8%A3%85Codex%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E6%B1%89%E5%8C%96%E5%8C%85-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
-          "mediaType": "image"
-        },
-        {
-          "name": "两步搞定安装Codex一键安装汉化包-画中画-02.png",
-          "url": "assets/4e30bbd600dc05f724ee119c/pip/两步搞定安装Codex一键安装汉化包-画中画-02.png",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/4e30bbd600dc05f724ee119c/pip/%E4%B8%A4%E6%AD%A5%E6%90%9E%E5%AE%9A%E5%AE%89%E8%A3%85Codex%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E6%B1%89%E5%8C%96%E5%8C%85-%E7%94%BB%E4%B8%AD%E7%94%BB-02.png?download=1",
           "mediaType": "image"
         }
       ],
@@ -957,7 +925,7 @@
     {
       "id": "41a78c4de3054581a3d344b5",
       "title": "codex装2个插件 直接成神",
-      "referencePreview": "assets/41a78c4de3054581a3d344b5/reference/preview.mp4",
+      "referencePreview": "",
       "overlayTitle": "codex装2个插件 直接成神",
       "scriptText": "我们Codex 安装好了之后,第一件事你要做什么？一定一定一定要听清楚!你只要安装两个插件,直接成神。一个是 Computer Use，直接把电脑的操控权全权交给 Codex，一个是 Google 的浏览器控制。我跟你说一下为什么啊?如果你让 Codex 接管了浏览器？所有信息、所有知识都将与它共舞。我已经做成好了 Skill？有需要的朋友评论区留言。",
       "publishCopy": "codex 成神的两个插件 两个插件让你的codex效率翻倍#codex#ai#ai赋能#ai实操",
@@ -1040,12 +1008,6 @@
       "claimText": "",
       "claimUrl": "",
       "pip": [
-        {
-          "name": "Codex最值得装的10个Skill-画中画-01.png",
-          "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-01.png",
-          "downloadUrl": "https://github.com/snala4451/maomao-share/raw/refs/heads/main/assets/b586fd5478cb5bdc85bd9d49/pip/Codex%E6%9C%80%E5%80%BC%E5%BE%97%E8%A3%85%E7%9A%8410%E4%B8%AASkill-%E7%94%BB%E4%B8%AD%E7%94%BB-01.png?download=1",
-          "mediaType": "image"
-        },
         {
           "name": "Codex最值得装的10个Skill-画中画-02.mp4",
           "url": "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-02.mp4",
@@ -1175,5 +1137,15 @@
       ]
     }
   ],
-  "skipped": []
+  "skipped": [
+    "assets/fbabe54e151c54220cbb6cd5/reference/preview.mp4（GitHub 未接受）",
+    "assets/45b08ed33061da3f01b836a4/reference/preview.mp4（GitHub 未接受）",
+    "assets/45b08ed33061da3f01b836a4/pip/Codex新功能!电脑历史一键参考-画中画-01.mp4（GitHub 未接受）",
+    "assets/6551b8588a9121f616bd6c34/pip/怎么样能让codex能力翻倍-画中画-01.mp4（GitHub 未接受）",
+    "assets/85614f5e077fbbb3e66335b5/pip/Skill越装越多,Codex反而越乱-画中画-02.mp4（GitHub 未接受）",
+    "assets/8090b5f36ec2421ec56a3fcd/claim/Codex5.6多Agent配置教程,Mac和Windows都能用#Codex-#Codex实操-#Codex教（GitHub 未接受）",
+    "assets/4e30bbd600dc05f724ee119c/pip/两步搞定安装Codex一键安装汉化包-画中画-02.png（GitHub 未接受）",
+    "assets/41a78c4de3054581a3d344b5/reference/preview.mp4（GitHub 未接受）",
+    "assets/b586fd5478cb5bdc85bd9d49/pip/Codex最值得装的10个Skill-画中画-01.png（GitHub 未接受）"
+  ]
 }
